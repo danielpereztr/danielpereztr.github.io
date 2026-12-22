@@ -1,1 +1,277 @@
-<!DOCTYPE html><html lang="en" ><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"><meta name="generator" content="Jekyll v4.2.2" /><meta property="og:title" content="Daniel Pérez" /><meta property="og:locale" content="en" /><meta name="description" content="Daniel Pérez Troncoso // Health Econ. PhD Student // UGR" /><meta property="og:description" content="Daniel Pérez Troncoso // Health Econ. PhD Student // UGR" /><link rel="canonical" href="https://danielpereztr.github.io/" /><meta property="og:url" content="https://danielpereztr.github.io/" /><meta property="og:site_name" content="Daniel Pérez" /><meta property="og:type" content="website" /><meta name="twitter:card" content="summary" /><meta property="twitter:title" content="Daniel Pérez" /><meta name="twitter:site" content="@danielpereztr" /> <script type="application/ld+json"> {"@context":"https://schema.org","@type":"WebSite","description":"Daniel Pérez Troncoso // Health Econ. PhD Student // UGR","headline":"Daniel Pérez","name":"Daniel Pérez","sameAs":["https://twitter.com/danielpereztr","https://github.com/danielpereztr"],"url":"https://danielpereztr.github.io/"}</script><title>Daniel Pérez</title><link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicons/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicons/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicons/favicon-16x16.png"><link rel="manifest" href="/assets/img/favicons/site.webmanifest"><link rel="shortcut icon" href="/assets/img/favicons/favicon.ico"><meta name="apple-mobile-web-app-title" content="Daniel Pérez"><meta name="application-name" content="Daniel Pérez"><meta name="msapplication-TileColor" content="#da532c"><meta name="msapplication-config" content="/assets/img/favicons/browserconfig.xml"><meta name="theme-color" content="#ffffff"><link rel="preconnect" href="https://fonts.googleapis.com" ><link rel="dns-prefetch" href="https://fonts.googleapis.com" ><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="dns-prefetch" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://fonts.googleapis.com" ><link rel="dns-prefetch" href="https://fonts.googleapis.com" ><link rel="preconnect" href="https://cdn.jsdelivr.net" ><link rel="dns-prefetch" href="https://cdn.jsdelivr.net" ><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato&family=Source+Sans+Pro:wght@400;600;700;900&display=swap"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4/dist/css/bootstrap.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.11.2/css/all.min.css"><link rel="stylesheet" href="/assets/css/style.css"> <script src="https://cdn.jsdelivr.net/npm/jquery@3/dist/jquery.min.js"></script> <script type="text/javascript"> class ModeToggle { static get MODE_KEY() { return "mode"; } static get MODE_ATTR() { return "data-mode"; } static get DARK_MODE() { return "dark"; } static get LIGHT_MODE() { return "light"; } static get ID() { return "mode-toggle"; } constructor() { if (this.hasMode) { if (this.isDarkMode) { if (!this.isSysDarkPrefer) { this.setDark(); } } else { if (this.isSysDarkPrefer) { this.setLight(); } } } let self = this; /* always follow the system prefers */ this.sysDarkPrefers.addEventListener("change", () => { if (self.hasMode) { if (self.isDarkMode) { if (!self.isSysDarkPrefer) { self.setDark(); } } else { if (self.isSysDarkPrefer) { self.setLight(); } } self.clearMode(); } self.notify(); }); } /* constructor() */ get sysDarkPrefers() { return window.matchMedia("(prefers-color-scheme: dark)"); } get isSysDarkPrefer() { return this.sysDarkPrefers.matches; } get isDarkMode() { return this.mode === ModeToggle.DARK_MODE; } get isLightMode() { return this.mode === ModeToggle.LIGHT_MODE; } get hasMode() { return this.mode != null; } get mode() { return sessionStorage.getItem(ModeToggle.MODE_KEY); } /* get the current mode on screen */ get modeStatus() { if (this.isDarkMode || (!this.hasMode && this.isSysDarkPrefer)) { return ModeToggle.DARK_MODE; } else { return ModeToggle.LIGHT_MODE; } } setDark() { $('html').attr(ModeToggle.MODE_ATTR, ModeToggle.DARK_MODE); sessionStorage.setItem(ModeToggle.MODE_KEY, ModeToggle.DARK_MODE); } setLight() { $('html').attr(ModeToggle.MODE_ATTR, ModeToggle.LIGHT_MODE); sessionStorage.setItem(ModeToggle.MODE_KEY, ModeToggle.LIGHT_MODE); } clearMode() { $('html').removeAttr(ModeToggle.MODE_ATTR); sessionStorage.removeItem(ModeToggle.MODE_KEY); } /* Notify another plugins that the theme mode has changed */ notify() { window.postMessage({ direction: ModeToggle.ID, message: this.modeStatus }, "*"); } } /* ModeToggle */ const toggle = new ModeToggle(); function flipMode() { if (toggle.hasMode) { if (toggle.isSysDarkPrefer) { if (toggle.isLightMode) { toggle.clearMode(); } else { toggle.setLight(); } } else { if (toggle.isDarkMode) { toggle.clearMode(); } else { toggle.setDark(); } } } else { if (toggle.isSysDarkPrefer) { toggle.setLight(); } else { toggle.setDark(); } } toggle.notify(); } /* flipMode() */ </script><body data-spy="scroll" data-target="#toc" data-topbar-visible="true"><div id="sidebar" class="d-flex flex-column align-items-end"><div class="profile-wrapper text-center"><div id="avatar"> <a href="/" alt="avatar" class="mx-auto"> <img src=" /assets/img/profile/pic.png " alt="avatar" onerror="this.style.display='none'"> </a></div><div class="site-title mt-3"> <a href="/">Daniel Pérez</a></div><div class="site-subtitle font-italic"></div></div><ul class="w-100"><li class="nav-item active"> <a href="/" class="nav-link"> <i class="fa-fw fas fa-home ml-xl-3 mr-xl-3 unloaded"></i> <span>HOME</span> </a><li class="nav-item"> <a href="/CV/" class="nav-link"> <i class="fa-fw fas fa-graduation-cap ml-xl-3 mr-xl-3 unloaded"></i> <span>CURRICULUM VITAE</span> </a><li class="nav-item"> <a href="/tags/" class="nav-link"> <i class="fa-fw fas fa-tag ml-xl-3 mr-xl-3 unloaded"></i> <span>TAGS</span> </a><li class="nav-item"> <a href="/categories/" class="nav-link"> <i class="fa-fw fas fa-stream ml-xl-3 mr-xl-3 unloaded"></i> <span>CATEGORIES</span> </a><li class="nav-item"> <a href="/archives/" class="nav-link"> <i class="fa-fw fas fa-archive ml-xl-3 mr-xl-3 unloaded"></i> <span>ARCHIVES</span> </a><li class="nav-item"> <a href="/Stuff/" class="nav-link"> <i class="fa-fw fas fa-cog ml-xl-3 mr-xl-3 unloaded"></i> <span>STUFF</span> </a></ul><div class="sidebar-bottom mt-auto d-flex flex-wrap justify-content-center align-items-center"> <button class="mode-toggle btn" aria-label="Switch Mode"> <i class="fas fa-adjust"></i> </button> <span class="icon-border"></span> <a href="https://github.com/danielpereztr" aria-label="github" target="_blank" rel="noopener"> <i class="fab fa-github"></i> </a> <a href="https://twitter.com/danielpereztr" aria-label="twitter" target="_blank" rel="noopener"> <i class="fab fa-twitter"></i> </a> <a href=" javascript:location.href = 'mailto:' + ['danielperez','ugr.es'].join('@')" aria-label="email" > <i class="fas fa-envelope"></i> </a> <a href="/feed.xml" aria-label="rss" > <i class="fas fa-rss"></i> </a></div></div><div id="topbar-wrapper" class="row justify-content-center"><div id="topbar" class="col-11 d-flex h-100 align-items-center justify-content-between"> <span id="breadcrumb"> <span>Home</span> </span> <i id="sidebar-trigger" class="fas fa-bars fa-fw"></i><div id="topbar-title"> Daniel Pérez</div><i id="search-trigger" class="fas fa-search fa-fw"></i> <span id="search-wrapper" class="align-items-center"> <i class="fas fa-search fa-fw"></i> <input class="form-control" id="search-input" type="search" aria-label="search" autocomplete="off" placeholder="Search..."> </span> <span id="search-cancel" >Cancel</span></div></div><div id="main-wrapper"><div id="main"><div class="row"><div id="core-wrapper" class="col-12 col-lg-11 col-xl-8"><div class="post pl-1 pr-1 pl-sm-2 pr-sm-2 pl-md-4 pr-md-4"><div id="post-list"><div class="post-preview"><h1> <a href="/posts/ARS/">Un atlas pensado para quienes necesitan modelizar costes sanitarios</a></h1><div class="post-content"><p> Un atlas pensado para quienes necesitan modelizar costes sanitarios Una parte importante de los modelos económicos en salud depende de algo aparentemente sencillo: poner un coste razonable a los p...</p></div><div class="post-meta text-muted d-flex"><div class="mr-auto"> <i class="far fa-calendar fa-fw"></i> <em class="timeago" data-ts="1775347200" data-toggle="tooltip" data-placement="bottom" data-tooltip-df="llll" data-capitalize="true" > 2026-04-05 </em> <i class="far fa-clock fa-fw"></i> <span class="readtime" data-toggle="tooltip" data-placement="bottom" title="670 words"> <em>3 min</em></span> <i class="far fa-folder-open fa-fw"></i> <span> Recursos </span></div></div></div><div class="post-preview"><h1> <a href="/posts/Tesis/">El papel del análisis coste-beneficios en la toma de decisiones sanitarias: Metodología para el cálculo de la disposición a pagar como estimador del valor monetario de una mejora en la salud</a></h1><div class="post-content"><p></p></div><div class="post-meta text-muted d-flex"><div class="mr-auto"> <i class="far fa-calendar fa-fw"></i> <em class="timeago" data-ts="1657497600" data-toggle="tooltip" data-placement="bottom" data-tooltip-df="llll" data-capitalize="true" > 2022-07-11 </em> <i class="far fa-clock fa-fw"></i> <span class="readtime" data-toggle="tooltip" data-placement="bottom" title="0 words"> <em>1 min</em></span> <i class="far fa-folder-open fa-fw"></i> <span> Docs </span></div></div></div><div class="post-preview"><h1> <a href="/posts/DCEtool/">DCEtool: Efficient and Accessible Discrete Choice Experiments</a></h1><div class="post-content"><p> What is DCEtool and how to install it DCEtool is a R package to design, respond and analyze DCEs. DCEtool has been coded in R using the visual interface provided by the shiny package. DCEtool is av...</p></div><div class="post-meta text-muted d-flex"><div class="mr-auto"> <i class="far fa-calendar fa-fw"></i> <em class="timeago" data-ts="1649376000" data-toggle="tooltip" data-placement="bottom" data-tooltip-df="llll" data-capitalize="true" > 2022-04-08 </em> <i class="far fa-clock fa-fw"></i> <span class="readtime" data-toggle="tooltip" data-placement="bottom" title="1069 words"> <em>5 min</em></span> <i class="far fa-folder-open fa-fw"></i> <span> Tutorial, Software, R </span></div></div></div><div class="post-preview"><h1> <a href="/posts/OptSeq/">(R Code & Data) Optimal sequential strategy to improve the precision of the estimators in a discrete choice experiment: a simulation study</a></h1><div class="post-content"><p> R code to replicate the simulations Constant simulations: Download Non-constant simulations: Download Results Excel file with the results: Download</p></div><div class="post-meta text-muted d-flex"><div class="mr-auto"> <i class="far fa-calendar fa-fw"></i> <em class="timeago" data-ts="1649203200" data-toggle="tooltip" data-placement="bottom" data-tooltip-df="llll" data-capitalize="true" > 2022-04-06 </em> <i class="far fa-clock fa-fw"></i> <span class="readtime" data-toggle="tooltip" data-placement="bottom" title="19 words"> <em>1 min</em></span> <i class="far fa-folder-open fa-fw"></i> <span> Paper </span></div></div></div></div><ul class="pagination align-items-center mt-4 mb-0 pl-lg-2"><li class="page-item disabled"> <a class="page-link btn-box-shadow" href="#" aria-label="previous-page"> <i class="fas fa-angle-left"></i> </a><li class="page-item active"> <a class="page-link btn-box-shadow" href="/">1</a><li class="page-index align-middle"> <span>1</span> <span class="text-muted">/ 1</span><li class="page-item disabled"> <a class="page-link btn-box-shadow" href="#" aria-label="next-page"> <i class="fas fa-angle-right"></i> </a></ul></div></div><div id="panel-wrapper" class="col-xl-3 pl-2 text-muted"><div class="access"><div id="access-lastmod" class="post"><div class="panel-heading">Recently Updated</div><ul class="post-content pl-0 pb-1 ml-1 mt-2"><li><a href="/posts/OptSeq/">(R Code & Data) Optimal sequential strategy to improve the precision of the estimators in a discrete choice experiment: a simulation study</a><li><a href="/posts/DCEtool/">DCEtool: Efficient and Accessible Discrete Choice Experiments</a><li><a href="/posts/Tesis/">El papel del análisis coste-beneficios en la toma de decisiones sanitarias: Metodología para el cálculo de la disposición a pagar como estimador del valor monetario de una mejora en la salud</a></ul></div><div id="access-tags"><div class="panel-heading">Trending Tags</div><div class="d-flex flex-wrap mt-3 mb-1 mr-3"> <a class="post-tag" href="/tags/dce/">DCE</a> <a class="post-tag" href="/tags/documentos/">Documentos</a> <a class="post-tag" href="/tags/recursos/">Recursos</a></div></div></div></div></div><footer class="d-flex w-100 justify-content-center"><div class="d-flex justify-content-between align-items-center text-muted"><div class="footer-left"><p class="mb-0"> © 2026 <a href="https://twitter.com/danielpereztr">Daniel Pérez</a>. <span data-toggle="tooltip" data-placement="top" title="Except where otherwise noted, the blog posts on this site are licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) License by the author.">Some rights reserved.</span></p></div><div class="footer-right"><p class="mb-0"> Powered by <a href="https://jekyllrb.com" target="_blank" rel="noopener">Jekyll</a> with <a href="https://github.com/cotes2020/jekyll-theme-chirpy" target="_blank" rel="noopener">Chirpy</a> theme.</p></div></div></footer></div><div id="search-result-wrapper" class="d-flex justify-content-center unloaded"><div class="col-12 col-sm-11 post-content"><div id="search-hints"><div id="access-tags"><div class="panel-heading">Trending Tags</div><div class="d-flex flex-wrap mt-3 mb-1 mr-3"> <a class="post-tag" href="/tags/dce/">DCE</a> <a class="post-tag" href="/tags/documentos/">Documentos</a> <a class="post-tag" href="/tags/recursos/">Recursos</a></div></div></div><div id="search-results" class="d-flex flex-wrap justify-content-center text-muted mt-3"></div></div></div></div><div id="mask"></div><a id="back-to-top" href="#" aria-label="back-to-top" class="btn btn-lg btn-box-shadow" role="button"> <i class="fas fa-angle-up"></i> </a> <script src="https://cdn.jsdelivr.net/npm/simple-jekyll-search@1.10.0/dest/simple-jekyll-search.min.js"></script> <script> SimpleJekyllSearch({ searchInput: document.getElementById('search-input'), resultsContainer: document.getElementById('search-results'), json: '/assets/js/data/search.json', searchResultTemplate: '<div class="pl-1 pr-1 pl-sm-2 pr-sm-2 pl-lg-4 pr-lg-4 pl-xl-0 pr-xl-0"> <a href="{url}">{title}</a><div class="post-meta d-flex flex-column flex-sm-row text-muted mt-1 mb-1"> {categories} {tags}</div><p>{snippet}</p></div>', noResultsText: '<p class="mt-5">Oops! No result founds.</p>', templateMiddleware: function(prop, value, template) { if (prop === 'categories') { if (value === '') { return `${value}`; } else { return `<div class="mr-sm-4"><i class="far fa-folder fa-fw"></i>${value}</div>`; } } if (prop === 'tags') { if (value === '') { return `${value}`; } else { return `<div><i class="fa fa-tag fa-fw"></i>${value}</div>`; } } } }); </script> <script src="https://cdn.jsdelivr.net/combine/npm/dayjs@1/dayjs.min.js,npm/dayjs@1/locale/en.min.js,npm/dayjs@1/plugin/relativeTime.min.js,npm/dayjs@1/plugin/localizedFormat.min.js"></script> <script defer src="/assets/js/dist/home.min.js"></script> <script src="https://cdn.jsdelivr.net/npm/bootstrap@4/dist/js/bootstrap.bundle.min.js"></script> <script defer src="/app.js"></script>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'self'; frame-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#bfdff2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12303f" media="(prefers-color-scheme: dark)">
+<!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Daniel Pérez Troncoso, economista de la salud | Daniel Pérez Troncoso</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Daniel Pérez Troncoso, economista de la salud" />
+<meta name="author" content="Daniel Pérez Troncoso" />
+<meta property="og:locale" content="es" />
+<meta name="description" content="Economista de la salud. Consultor HEOR en Outcomes’10. Publicaciones, herramientas y materiales de evaluación económica y experimentos de elección discreta." />
+<meta name="twitter:description" property="og:description" content="Economista de la salud. Consultor HEOR en Outcomes’10. Publicaciones, herramientas y materiales de evaluación económica y experimentos de elección discreta." />
+<link rel="canonical" href="https://danielpereztr.github.io/" />
+<meta property="og:url" content="https://danielpereztr.github.io/" />
+<meta property="og:site_name" content="Daniel Pérez Troncoso" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Daniel Pérez Troncoso, economista de la salud" />
+<meta name="twitter:site" content="@danielpereztr" />
+<meta name="twitter:creator" content="@Daniel Pérez Troncoso" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","author":{"@type":"Person","name":"Daniel Pérez Troncoso"},"description":"Economista de la salud. Consultor HEOR en Outcomes’10. Publicaciones, herramientas y materiales de evaluación económica y experimentos de elección discreta.","headline":"Daniel Pérez Troncoso, economista de la salud","name":"Daniel Pérez Troncoso","publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://danielpereztr.github.io/assets/img/profile/pic.png"},"name":"Daniel Pérez Troncoso"},"url":"https://danielpereztr.github.io/"}</script>
+<!-- End Jekyll SEO tag -->
+
+<link rel="alternate" hreflang="es" href="https://danielpereztr.github.io/">
+<link rel="alternate" hreflang="en" href="https://danielpereztr.github.io/en/">
+<link rel="icon" href="/assets/img/favicons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicons/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/assets/img/favicons/apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" title="Daniel Pérez Troncoso" href="/feed.xml">
+<link rel="preload" href="/assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=1797973845">
+<script src="/assets/js/site.js?v=1797973845" defer></script>
+</head>
+<body class="is-home">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="name" href="/" aria-current="page">Daniel Pérez</a>
+    <nav aria-label="Principal">
+      <a href="/#herramientas">Herramientas</a>
+      <a href="/#publicaciones">Publicaciones</a>
+      <a href="/#materiales">Materiales</a>
+      <a href="/CV/">CV</a>
+    </nav>
+    <a class="lang" href="/en/" lang="en" hreflang="en">English</a>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <img class="face" src="/assets/img/profile/pic.png" width="298" height="300" alt="Retrato de Daniel Pérez Troncoso">
+      <h1>Daniel Pérez Troncoso</h1>
+      <p class="role">Economista de la salud</p>
+      <p class="intro">Consultor HEOR en Outcomes’10, en remoto desde Sevilla. Trabajo con modelos de decisión, impacto presupuestario y análisis estadístico.</p>
+      <p class="acts"><a class="btn" href="#herramientas">Ver las herramientas</a> <a class="btn ghost" href="#publicaciones">Ver las publicaciones</a></p>
+    </div>
+    <figure class="plane" data-plane>
+  <svg viewBox="0 0 560 540" role="img" aria-labelledby="plane-t plane-d">
+    <title id="plane-t">Plano coste-efectividad</title><desc id="plane-d">Nube de simulaciones de un análisis de sensibilidad probabilístico, con el umbral de disposición a pagar como una recta que pasa por el origen.</desc>
+    <path class="axis" d="M40 385.6H540M140 20V490"/>
+    <g class="pts"><circle cx="272.1" cy="234.8" r="4"/><circle cx="274.2" cy="284.7" r="4"/><circle cx="224.9" cy="294.5" r="4"/><circle cx="367.8" cy="208.9" r="4"/><circle cx="362.6" cy="221.3" r="4"/><circle cx="317.6" cy="239.9" r="4"/><circle cx="173.4" cy="246.0" r="4"/><circle cx="325.4" cy="218.2" r="4"/><circle cx="171.6" cy="405.5" r="4"/><circle cx="227.7" cy="309.2" r="4"/><circle cx="311.4" cy="256.1" r="4"/><circle cx="326.5" cy="287.6" r="4"/><circle cx="311.6" cy="229.1" r="4"/><circle cx="243.7" cy="170.3" r="4"/><circle cx="329.0" cy="174.3" r="4"/><circle cx="246.6" cy="319.6" r="4"/><circle cx="265.9" cy="274.6" r="4"/><circle cx="334.2" cy="230.6" r="4"/><circle cx="258.7" cy="329.0" r="4"/><circle cx="253.6" cy="197.5" r="4"/><circle cx="233.4" cy="263.7" r="4"/><circle cx="319.9" cy="341.6" r="4"/><circle cx="293.4" cy="179.2" r="4"/><circle cx="149.0" cy="325.9" r="4"/><circle cx="282.6" cy="312.6" r="4"/><circle cx="324.8" cy="252.7" r="4"/><circle cx="187.5" cy="243.1" r="4"/><circle cx="336.9" cy="187.1" r="4"/><circle cx="390.8" cy="205.2" r="4"/><circle cx="298.3" cy="336.9" r="4"/><circle cx="333.1" cy="283.6" r="4"/><circle cx="258.3" cy="347.9" r="4"/><circle cx="222.3" cy="314.8" r="4"/><circle cx="380.2" cy="355.0" r="4"/><circle cx="188.0" cy="278.9" r="4"/><circle cx="391.0" cy="191.9" r="4"/><circle cx="157.0" cy="457.6" r="4"/><circle cx="315.0" cy="297.1" r="4"/><circle cx="211.6" cy="226.0" r="4"/><circle cx="367.1" cy="225.4" r="4"/><circle cx="307.2" cy="228.0" r="4"/><circle cx="401.6" cy="186.0" r="4"/><circle cx="326.3" cy="214.9" r="4"/><circle cx="180.2" cy="217.7" r="4"/><circle cx="356.9" cy="206.0" r="4"/><circle cx="151.8" cy="344.1" r="4"/><circle cx="349.0" cy="351.7" r="4"/><circle cx="277.1" cy="202.1" r="4"/><circle cx="198.2" cy="191.7" r="4"/><circle cx="328.6" cy="256.8" r="4"/><circle cx="312.7" cy="213.1" r="4"/><circle cx="298.4" cy="187.4" r="4"/><circle cx="243.7" cy="300.7" r="4"/><circle cx="362.9" cy="234.8" r="4"/><circle cx="228.4" cy="222.5" r="4"/><circle cx="392.6" cy="253.9" r="4"/><circle cx="193.4" cy="300.0" r="4"/><circle cx="279.6" cy="281.8" r="4"/><circle cx="388.3" cy="290.9" r="4"/><circle cx="378.2" cy="309.0" r="4"/><circle cx="234.9" cy="239.6" r="4"/><circle cx="369.0" cy="181.9" r="4"/><circle cx="314.2" cy="243.6" r="4"/><circle cx="300.7" cy="221.6" r="4"/><circle cx="277.7" cy="247.3" r="4"/><circle cx="330.1" cy="247.1" r="4"/><circle cx="343.5" cy="208.2" r="4"/><circle cx="430.7" cy="194.4" r="4"/><circle cx="260.1" cy="292.8" r="4"/><circle cx="289.1" cy="204.0" r="4"/><circle cx="266.4" cy="244.3" r="4"/><circle cx="418.6" cy="375.1" r="4"/><circle cx="211.3" cy="271.0" r="4"/><circle cx="317.9" cy="236.5" r="4"/><circle cx="259.8" cy="230.0" r="4"/><circle cx="309.7" cy="285.7" r="4"/><circle cx="460.1" cy="183.0" r="4"/><circle cx="251.2" cy="279.0" r="4"/><circle cx="274.2" cy="269.2" r="4"/><circle cx="99.0" cy="352.3" r="4"/><circle cx="360.6" cy="308.6" r="4"/><circle cx="285.3" cy="203.4" r="4"/><circle cx="349.9" cy="149.5" r="4"/><circle cx="170.9" cy="320.7" r="4"/><circle cx="266.1" cy="229.9" r="4"/><circle cx="366.4" cy="399.3" r="4"/><circle cx="366.2" cy="323.9" r="4"/><circle cx="337.8" cy="335.9" r="4"/><circle cx="302.3" cy="183.2" r="4"/><circle cx="279.5" cy="251.9" r="4"/><circle cx="345.8" cy="233.4" r="4"/><circle cx="283.8" cy="168.5" r="4"/><circle cx="363.4" cy="254.2" r="4"/><circle cx="482.2" cy="267.6" r="4"/><circle cx="354.0" cy="255.6" r="4"/><circle cx="299.3" cy="214.1" r="4"/><circle cx="305.6" cy="216.1" r="4"/><circle cx="183.1" cy="387.4" r="4"/><circle cx="333.0" cy="305.1" r="4"/><circle cx="218.1" cy="373.6" r="4"/><circle cx="378.6" cy="185.6" r="4"/><circle cx="393.1" cy="283.9" r="4"/><circle cx="290.1" cy="329.9" r="4"/><circle cx="343.6" cy="145.5" r="4"/><circle cx="227.7" cy="185.1" r="4"/><circle cx="359.2" cy="248.5" r="4"/><circle cx="152.0" cy="219.3" r="4"/><circle cx="283.3" cy="299.3" r="4"/><circle cx="318.0" cy="226.0" r="4"/><circle cx="394.9" cy="288.4" r="4"/><circle cx="369.5" cy="143.3" r="4"/><circle cx="391.7" cy="238.1" r="4"/><circle cx="237.9" cy="214.9" r="4"/><circle cx="298.1" cy="250.0" r="4"/><circle cx="389.7" cy="243.8" r="4"/><circle cx="129.2" cy="336.4" r="4"/><circle cx="160.2" cy="252.5" r="4"/><circle cx="312.2" cy="290.4" r="4"/><circle cx="289.3" cy="209.5" r="4"/><circle cx="295.5" cy="177.3" r="4"/><circle cx="285.7" cy="198.0" r="4"/><circle cx="394.4" cy="127.7" r="4"/><circle cx="243.0" cy="221.8" r="4"/><circle cx="158.7" cy="369.3" r="4"/><circle cx="152.6" cy="239.7" r="4"/><circle cx="203.8" cy="289.1" r="4"/><circle cx="276.5" cy="266.4" r="4"/><circle cx="248.6" cy="259.4" r="4"/><circle cx="415.4" cy="216.6" r="4"/><circle cx="327.2" cy="186.9" r="4"/><circle cx="276.1" cy="341.8" r="4"/><circle cx="251.1" cy="207.3" r="4"/><circle cx="174.8" cy="334.4" r="4"/><circle cx="360.5" cy="188.7" r="4"/><circle cx="290.5" cy="210.8" r="4"/><circle cx="301.6" cy="328.5" r="4"/><circle cx="180.5" cy="335.0" r="4"/><circle cx="354.6" cy="273.7" r="4"/><circle cx="226.8" cy="328.0" r="4"/><circle cx="182.8" cy="302.4" r="4"/><circle cx="207.4" cy="264.9" r="4"/><circle cx="124.8" cy="294.1" r="4"/><circle cx="245.1" cy="393.6" r="4"/><circle cx="340.7" cy="260.5" r="4"/><circle cx="133.9" cy="364.7" r="4"/><circle cx="310.4" cy="281.6" r="4"/><circle cx="344.6" cy="196.7" r="4"/><circle cx="336.6" cy="225.0" r="4"/><circle cx="383.4" cy="189.4" r="4"/><circle cx="321.6" cy="377.3" r="4"/><circle cx="352.8" cy="159.7" r="4"/><circle cx="269.2" cy="295.7" r="4"/><circle cx="425.8" cy="323.4" r="4"/><circle cx="322.8" cy="101.3" r="4"/><circle cx="225.1" cy="239.2" r="4"/><circle cx="422.0" cy="224.5" r="4"/><circle cx="329.3" cy="192.2" r="4"/><circle cx="226.6" cy="286.4" r="4"/><circle cx="310.5" cy="203.1" r="4"/><circle cx="287.6" cy="273.0" r="4"/><circle cx="218.9" cy="305.4" r="4"/><circle cx="352.4" cy="233.6" r="4"/><circle cx="230.3" cy="331.2" r="4"/><circle cx="476.7" cy="129.6" r="4"/><circle cx="334.6" cy="404.2" r="4"/><circle cx="333.5" cy="216.6" r="4"/><circle cx="407.9" cy="195.6" r="4"/><circle cx="285.3" cy="229.8" r="4"/><circle cx="153.9" cy="241.5" r="4"/><circle cx="312.7" cy="295.7" r="4"/><circle cx="382.8" cy="119.3" r="4"/><circle cx="191.8" cy="333.0" r="4"/><circle cx="310.4" cy="242.3" r="4"/><circle cx="262.1" cy="328.9" r="4"/><circle cx="438.4" cy="148.3" r="4"/><circle cx="206.4" cy="369.8" r="4"/><circle cx="409.2" cy="160.8" r="4"/><circle cx="417.5" cy="169.1" r="4"/><circle cx="229.0" cy="264.2" r="4"/><circle cx="138.8" cy="355.3" r="4"/><circle cx="285.9" cy="229.6" r="4"/><circle cx="239.1" cy="284.4" r="4"/><circle cx="322.1" cy="226.7" r="4"/><circle cx="334.7" cy="232.9" r="4"/><circle cx="267.3" cy="219.4" r="4"/><circle cx="293.5" cy="309.6" r="4"/><circle cx="246.2" cy="274.5" r="4"/><circle cx="282.3" cy="253.1" r="4"/><circle cx="290.0" cy="249.5" r="4"/><circle cx="280.6" cy="340.2" r="4"/><circle cx="319.5" cy="186.2" r="4"/><circle cx="320.4" cy="261.9" r="4"/><circle cx="321.3" cy="309.1" r="4"/><circle cx="157.3" cy="299.9" r="4"/><circle cx="224.9" cy="236.2" r="4"/><circle cx="214.1" cy="445.7" r="4"/><circle cx="217.2" cy="187.5" r="4"/><circle cx="263.3" cy="352.7" r="4"/><circle cx="236.6" cy="245.8" r="4"/><circle cx="324.8" cy="238.1" r="4"/><circle cx="393.9" cy="183.1" r="4"/><circle cx="288.5" cy="224.2" r="4"/><circle cx="405.8" cy="163.0" r="4"/><circle cx="361.7" cy="303.0" r="4"/><circle cx="279.6" cy="219.0" r="4"/><circle cx="269.2" cy="201.6" r="4"/><circle cx="331.7" cy="191.1" r="4"/><circle cx="275.1" cy="109.4" r="4"/><circle cx="376.8" cy="245.1" r="4"/><circle cx="296.3" cy="99.5" r="4"/><circle cx="266.0" cy="214.6" r="4"/><circle cx="358.6" cy="237.4" r="4"/><circle cx="208.3" cy="275.4" r="4"/><circle cx="315.2" cy="182.9" r="4"/><circle cx="344.8" cy="240.8" r="4"/><circle cx="349.8" cy="207.7" r="4"/><circle cx="304.4" cy="252.1" r="4"/><circle cx="273.0" cy="223.8" r="4"/><circle cx="216.2" cy="322.8" r="4"/><circle cx="290.3" cy="349.6" r="4"/><circle cx="259.5" cy="393.0" r="4"/><circle cx="242.2" cy="241.1" r="4"/><circle cx="329.6" cy="250.6" r="4"/><circle cx="273.8" cy="352.2" r="4"/><circle cx="417.9" cy="186.9" r="4"/><circle cx="366.5" cy="289.2" r="4"/><circle cx="277.0" cy="375.7" r="4"/><circle cx="344.6" cy="185.2" r="4"/><circle cx="157.2" cy="306.8" r="4"/><circle cx="334.1" cy="353.6" r="4"/><circle cx="162.2" cy="367.1" r="4"/><circle cx="246.0" cy="360.4" r="4"/><circle cx="292.2" cy="244.2" r="4"/><circle cx="334.4" cy="202.8" r="4"/><circle cx="395.2" cy="154.7" r="4"/><circle cx="198.2" cy="321.1" r="4"/><circle cx="215.8" cy="350.3" r="4"/><circle cx="284.3" cy="261.7" r="4"/><circle cx="324.3" cy="346.1" r="4"/><circle cx="203.4" cy="289.9" r="4"/><circle cx="276.0" cy="283.8" r="4"/><circle cx="285.6" cy="308.1" r="4"/><circle cx="339.1" cy="222.5" r="4"/><circle cx="283.9" cy="303.3" r="4"/><circle cx="277.8" cy="430.6" r="4"/><circle cx="221.3" cy="280.4" r="4"/><circle cx="184.7" cy="282.4" r="4"/><circle cx="300.3" cy="341.1" r="4"/><circle cx="272.5" cy="285.1" r="4"/><circle cx="322.2" cy="212.3" r="4"/><circle cx="287.5" cy="313.1" r="4"/><circle cx="279.9" cy="267.5" r="4"/><circle cx="341.4" cy="225.4" r="4"/><circle cx="239.4" cy="359.6" r="4"/><circle cx="263.9" cy="314.0" r="4"/><circle cx="212.2" cy="292.7" r="4"/><circle cx="255.6" cy="265.0" r="4"/><circle cx="326.6" cy="273.5" r="4"/><circle cx="452.7" cy="226.8" r="4"/><circle cx="367.1" cy="227.6" r="4"/><circle cx="368.1" cy="380.0" r="4"/><circle cx="237.4" cy="262.3" r="4"/><circle cx="332.2" cy="103.6" r="4"/><circle cx="312.6" cy="174.6" r="4"/><circle cx="343.7" cy="184.8" r="4"/><circle cx="325.7" cy="258.1" r="4"/><circle cx="325.6" cy="314.5" r="4"/><circle cx="372.7" cy="295.4" r="4"/><circle cx="307.4" cy="124.8" r="4"/><circle cx="274.4" cy="264.1" r="4"/><circle cx="371.4" cy="232.0" r="4"/><circle cx="233.5" cy="262.9" r="4"/><circle cx="330.7" cy="203.5" r="4"/><circle cx="235.9" cy="170.7" r="4"/><circle cx="406.7" cy="221.0" r="4"/><circle cx="308.8" cy="280.3" r="4"/><circle cx="389.0" cy="271.0" r="4"/><circle cx="337.2" cy="274.2" r="4"/><circle cx="241.4" cy="232.1" r="4"/><circle cx="383.4" cy="230.4" r="4"/><circle cx="242.6" cy="226.1" r="4"/><circle cx="286.5" cy="242.4" r="4"/><circle cx="396.6" cy="156.2" r="4"/><circle cx="253.6" cy="132.5" r="4"/><circle cx="290.2" cy="212.1" r="4"/><circle cx="244.7" cy="277.7" r="4"/><circle cx="167.5" cy="191.0" r="4"/><circle cx="385.6" cy="303.3" r="4"/><circle cx="184.6" cy="393.7" r="4"/><circle cx="372.3" cy="261.5" r="4"/><circle cx="285.8" cy="280.7" r="4"/><circle cx="281.5" cy="329.5" r="4"/><circle cx="291.7" cy="347.6" r="4"/><circle cx="285.0" cy="243.0" r="4"/><circle cx="322.7" cy="263.7" r="4"/><circle cx="226.7" cy="271.1" r="4"/><circle cx="256.1" cy="175.5" r="4"/><circle cx="343.7" cy="249.7" r="4"/><circle cx="257.0" cy="314.0" r="4"/><circle cx="224.4" cy="303.2" r="4"/><circle cx="310.6" cy="222.0" r="4"/><circle cx="329.8" cy="118.9" r="4"/><circle cx="240.7" cy="275.5" r="4"/><circle cx="485.6" cy="310.5" r="4"/><circle cx="253.5" cy="261.8" r="4"/><circle cx="300.8" cy="231.8" r="4"/><circle cx="273.3" cy="243.3" r="4"/><circle cx="293.7" cy="211.8" r="4"/><circle cx="157.5" cy="357.6" r="4"/><circle cx="289.8" cy="323.4" r="4"/><circle cx="216.9" cy="245.7" r="4"/><circle cx="244.5" cy="236.2" r="4"/><circle cx="342.2" cy="224.4" r="4"/><circle cx="325.6" cy="255.0" r="4"/><circle cx="191.4" cy="294.3" r="4"/><circle cx="321.8" cy="282.2" r="4"/><circle cx="283.0" cy="216.7" r="4"/><circle cx="228.5" cy="241.1" r="4"/><circle cx="420.4" cy="251.6" r="4"/><circle cx="300.3" cy="266.1" r="4"/><circle cx="397.8" cy="205.7" r="4"/><circle cx="352.8" cy="281.9" r="4"/><circle cx="288.9" cy="261.2" r="4"/><circle cx="165.7" cy="212.7" r="4"/><circle cx="353.0" cy="346.6" r="4"/><circle cx="342.1" cy="251.2" r="4"/><circle cx="321.4" cy="227.6" r="4"/><circle cx="185.1" cy="307.4" r="4"/><circle cx="394.5" cy="261.3" r="4"/><circle cx="218.4" cy="366.7" r="4"/><circle cx="204.5" cy="267.6" r="4"/><circle cx="408.5" cy="195.3" r="4"/><circle cx="307.2" cy="118.0" r="4"/><circle cx="253.6" cy="313.3" r="4"/><circle cx="327.0" cy="214.6" r="4"/><circle cx="219.0" cy="354.9" r="4"/><circle cx="310.4" cy="238.4" r="4"/><circle cx="198.5" cy="302.4" r="4"/><circle cx="252.0" cy="244.5" r="4"/><circle cx="281.8" cy="268.2" r="4"/><circle cx="265.3" cy="203.9" r="4"/><circle cx="387.4" cy="250.9" r="4"/><circle cx="349.2" cy="287.2" r="4"/><circle cx="295.0" cy="212.7" r="4"/><circle cx="396.0" cy="249.0" r="4"/><circle cx="284.8" cy="249.9" r="4"/><circle cx="185.1" cy="293.5" r="4"/><circle cx="242.7" cy="252.9" r="4"/><circle cx="210.9" cy="406.9" r="4"/><circle cx="292.7" cy="243.4" r="4"/><circle cx="251.6" cy="218.4" r="4"/><circle cx="270.9" cy="303.5" r="4"/><circle cx="323.4" cy="345.2" r="4"/><circle cx="242.6" cy="277.0" r="4"/><circle cx="349.4" cy="250.8" r="4"/><circle cx="311.6" cy="293.3" r="4"/><circle cx="311.1" cy="151.6" r="4"/><circle cx="242.0" cy="131.2" r="4"/><circle cx="244.9" cy="273.9" r="4"/><circle cx="302.1" cy="193.6" r="4"/><circle cx="203.4" cy="416.9" r="4"/><circle cx="332.4" cy="197.7" r="4"/><circle cx="333.7" cy="85.1" r="4"/><circle cx="304.3" cy="240.0" r="4"/><circle cx="355.0" cy="216.4" r="4"/><circle cx="406.5" cy="297.9" r="4"/><circle cx="263.7" cy="479.4" r="4"/><circle cx="346.9" cy="264.4" r="4"/><circle cx="354.7" cy="107.4" r="4"/><circle cx="289.6" cy="275.9" r="4"/><circle cx="255.0" cy="322.9" r="4"/><circle cx="245.9" cy="235.5" r="4"/><circle cx="292.6" cy="255.3" r="4"/><circle cx="277.9" cy="208.3" r="4"/><circle cx="324.6" cy="257.6" r="4"/><circle cx="336.5" cy="254.3" r="4"/><circle cx="209.3" cy="197.6" r="4"/><circle cx="322.6" cy="308.1" r="4"/><circle cx="365.5" cy="214.5" r="4"/><circle cx="180.5" cy="197.5" r="4"/><circle cx="313.3" cy="198.1" r="4"/><circle cx="303.8" cy="264.8" r="4"/><circle cx="181.6" cy="236.2" r="4"/><circle cx="292.1" cy="277.1" r="4"/><circle cx="314.6" cy="247.4" r="4"/><circle cx="337.3" cy="267.5" r="4"/><circle cx="287.4" cy="391.8" r="4"/><circle cx="260.4" cy="228.6" r="4"/><circle cx="383.6" cy="251.9" r="4"/><circle cx="281.5" cy="166.2" r="4"/><circle cx="267.2" cy="222.8" r="4"/><circle cx="407.5" cy="219.4" r="4"/><circle cx="375.9" cy="275.6" r="4"/><circle cx="304.5" cy="260.2" r="4"/><circle cx="298.0" cy="188.5" r="4"/><circle cx="457.3" cy="246.3" r="4"/><circle cx="249.7" cy="242.9" r="4"/><circle cx="216.1" cy="253.9" r="4"/><circle cx="330.0" cy="264.1" r="4"/><circle cx="327.2" cy="342.8" r="4"/><circle cx="343.2" cy="337.3" r="4"/><circle cx="241.2" cy="310.1" r="4"/><circle cx="261.9" cy="216.9" r="4"/><circle cx="295.7" cy="282.7" r="4"/><circle cx="328.0" cy="151.1" r="4"/><circle cx="290.4" cy="237.7" r="4"/><circle cx="376.8" cy="215.5" r="4"/><circle cx="200.1" cy="137.3" r="4"/><circle cx="444.6" cy="331.1" r="4"/><circle cx="287.3" cy="235.6" r="4"/><circle cx="357.6" cy="197.2" r="4"/><circle cx="270.9" cy="330.9" r="4"/><circle cx="297.2" cy="194.7" r="4"/><circle cx="213.7" cy="347.9" r="4"/><circle cx="288.3" cy="379.3" r="4"/><circle cx="271.8" cy="292.9" r="4"/><circle cx="321.6" cy="292.8" r="4"/><circle cx="228.3" cy="304.5" r="4"/><circle cx="286.5" cy="302.0" r="4"/><circle cx="290.8" cy="214.1" r="4"/></g>
+    <path class="wtp" d="M40 450.9L540 124.4"/>
+    <text x="540" y="414" text-anchor="end">AVAC adicionales</text>
+    <text x="152" y="32">Coste adicional</text>
+  </svg>
+  <figcaption>
+    <div class="ctl" hidden>
+      <label for="wtp">Disposición a pagar por AVAC <output for="wtp" data-wtp></output></label>
+      <input id="wtp" type="range" min="0" max="60000" step="1000" value="25000">
+    </div>
+    <p class="prob" hidden>Probabilidad de ser coste-efectivo: <strong data-prob></strong></p>
+    <p class="note">Ejemplo con datos simulados.</p>
+  </figcaption>
+</figure>
+
+  </div>
+</section>
+
+<section class="wrap sec" id="herramientas">
+  <div class="head"><h2>Herramientas</h2><p>Aplicaciones, paquetes de R y modelos para evaluación económica y experimentos de elección discreta.</p></div>
+  <article class="feat">
+    <a class="shot" href="https://atlasretributivosanitario.github.io/" tabindex="-1"><img src="/assets/img/atlas-mapa.webp" width="1396" height="974" alt="Mapa de España del Atlas retributivo sanitario, con cada comunidad coloreada según su retribución y Murcia seleccionada"></a>
+    <div>
+      <h3>Atlas retributivo sanitario</h3>
+      <p>Costes salariales del personal sanitario público, por comunidad autónoma y categoría profesional, para valorar recursos humanos en un modelo económico. Reúne fuentes oficiales y mantiene la trazabilidad de cada dato.</p>
+      <p class="acts"><a class="btn" href="https://atlasretributivosanitario.github.io/">Abrir el atlas</a> <a class="more" href="/posts/ARS/">Por qué lo hice</a></p>
+    </div>
+  </article>
+  <article class="feat second">
+    <div>
+      <h3>DCEtool</h3>
+      <p>Paquete de R con interfaz visual para diseñar, responder y analizar experimentos de elección discreta. Está en CRAN.</p>
+      <pre class="cmd" tabindex="0"><code>install.packages('DCEtool')</code></pre>
+      <p class="acts"><a class="btn" href="/posts/DCEtool/">Leer el tutorial</a> <a class="more" href="https://cran.r-project.org/package=DCEtool">Ver en CRAN</a> <a class="more" href="https://github.com/danielpereztr/DCEtool">Código en GitHub</a></p>
+    </div>
+    <a class="shot" href="/posts/DCEtool/" tabindex="-1"><img src="/assets/img/dcetool.webp" width="1025" height="882" loading="lazy" alt="Pantalla de resultados de DCEtool, con la tabla de respuestas y un gráfico de utilidades con intervalos"></a>
+  </article>
+  <ul class="rows">
+    <li><h3>Modelo coste-efectividad en Google Sheets</h3><p>Demuestra que Google Sheets puede con un modelo farmacoeconómico igual que Excel. Tres estados (sano, enfermo, muerto), costes y AVAC a lo largo de la vida de los pacientes, RCEI y análisis de sensibilidad probabilístico con macros.</p><p><a class="more" href="https://docs.google.com/spreadsheets/d/12KhKPPLDmv5_ZqewUUGz4YmaTT6nAWf8MVIb_579WwA/edit?usp=sharing">Abrir la hoja</a></p></li>
+    <li><h3>ICER tool</h3><p>Aplicación web en Shiny. Epstein y Pérez-Troncoso, 2021.</p><p><a class="more" href="https://icertool.shinyapps.io/ICERtool/">Abrir la aplicación</a></p></li>
+    <li><h3>DCEmgmt</h3><p>Paquete de R para reestructurar y procesar datos de experimentos de elección discreta.</p><p><a class="more" href="https://cran.r-project.org/package=DCEmgmt">Ver en CRAN</a></p></li>
+    <li><h3>Plantilla de R Shiny</h3><p>Interfaz de R Shiny sencilla y fácil de usar, vacía, para usarla como esqueleto de un proyecto nuevo.</p><p><a class="more" href="https://github.com/danielpereztr/danielpereztr.github.io/blob/f27e731e41014fe86491ea91d055abecff908836/download/shiny_interface.R">Ver el código</a></p></li>
+  </ul>
+</section>
+
+<section class="tint" id="publicaciones">
+  <div class="wrap sec" data-pubs data-one="publicación" data-many="publicaciones">
+    <div class="head"><h2>Publicaciones</h2></div>
+    <div class="find" hidden>
+      <label for="q">Buscar por título, autor o revista</label>
+      <input id="q" type="search" autocomplete="off" spellcheck="false">
+      <div class="chips" role="group" aria-label="Filtrar por tema">
+        <button type="button" data-topic="" aria-pressed="true">Todas</button>
+        <button type="button" data-topic="economic" aria-pressed="false">Evaluación económica y ETS</button>
+        <button type="button" data-topic="preferences" aria-pressed="false">Preferencias y DCE</button>
+        <button type="button" data-topic="systems" aria-pressed="false">Políticas y salud pública</button>
+      </div>
+      <p class="count" role="status" data-count></p>
+    </div>
+    <div class="year" data-year>
+      <h3>2024</h3>
+      <ol>
+        <li data-topics="preferences systems">
+          <h4><a href="https://doi.org/10.1016/j.jval.2024.01.021">Public Acceptance Of Measures To Control Infectious Diseases Under Different Scenarios Of Severity And Transmissibility</a></h4>
+          <p class="venue">Artículo. <cite>Value in Health</cite></p>
+          <p class="auth">Epstein, D., <b>Pérez-Troncoso, D.</b>, Ruiz-Adame, M. and Castañeda, J.A.
+</p>
+          <p class="links"><a href="https://www.scimagojr.com/journalsearch.php?q=22377&amp;tip=sid&amp;exact=no">Indicadores SJR</a><button type="button" class="copy" hidden data-ok="Cita copiada" data-bad="No se pudo copiar" data-cite="Epstein, D., Pérez-Troncoso, D., Ruiz-Adame, M. and Castañeda, J.A. (2024). Public Acceptance Of Measures To Control Infectious Diseases Under Different Scenarios Of Severity And Transmissibility. Value in Health. https://doi.org/10.1016/j.jval.2024.01.021">Copiar la cita<span class="vh">: Public Acceptance Of Measures To Control Infectious Diseases Under Different Scenarios Of Severity And Transmissibility</span></button>
+          </p>
+        </li>
+      </ol>
+    </div>
+    <div class="year" data-year>
+      <h3>2023</h3>
+      <ol>
+        <li data-topics="economic">
+          <h4><a href="https://doi.org/10.1093/bjs/znac386">Cost-effectiveness of carotid endarterectomy in symptomatic patients</a></h4>
+          <p class="venue">Artículo. <cite>British Journal of Surgery</cite>, 110(2), 193-199</p>
+          <p class="auth"><b>Perez-Troncoso, D.</b>, Epstein, D., Davies, A. H., &amp; Thapar, A.
+</p>
+          <p class="links"><a href="https://www.scimagojr.com/journalsearch.php?q=20996&amp;tip=sid&amp;exact=no">Indicadores SJR</a><button type="button" class="copy" hidden data-ok="Cita copiada" data-bad="No se pudo copiar" data-cite="Perez-Troncoso, D., Epstein, D., Davies, A. H., &amp; Thapar, A. (2023). Cost-effectiveness of carotid endarterectomy in symptomatic patients. British Journal of Surgery, 110(2), 193-199. https://doi.org/10.1093/bjs/znac386">Copiar la cita<span class="vh">: Cost-effectiveness of carotid endarterectomy in symptomatic patients</span></button>
+          </p>
+        </li>
+        <li data-topics="economic">
+          <h4><a href="https://doi.org/10.1186/s12962-023-00456-6">INES: Interactive tool for construction and extrapolation of partitioned survival models</a></h4>
+          <p class="venue">Artículo. <cite>Cost Effectiveness and Resource Allocation</cite></p>
+          <p class="auth">Gimeno-Ballester, V., <b>Perez-Troncoso, D.</b>, Olry-Labry, A. and Epstein, D.
+</p>
+          <p class="links"><a href="https://www.scimagojr.com/journalsearch.php?q=21100233600&amp;tip=sid&amp;exact=no">Indicadores SJR</a><button type="button" class="copy" hidden data-ok="Cita copiada" data-bad="No se pudo copiar" data-cite="Gimeno-Ballester, V., Perez-Troncoso, D., Olry-Labry, A. and Epstein, D. (2023). INES: Interactive tool for construction and extrapolation of partitioned survival models. Cost Effectiveness and Resource Allocation. https://doi.org/10.1186/s12962-023-00456-6">Copiar la cita<span class="vh">: INES: Interactive tool for construction and extrapolation of partitioned survival models</span></button>
+          </p>
+        </li>
+        <li data-topics="systems">
+          <h4><a href="https://scientiasalut.gencat.cat/handle/11351/10681" lang="ca">La càrrega futura de l'excés de casos de diabetis mellitus de tipus 1 durant la pandèmia de COVID a Catalunya</a></h4>
+          <p class="venue">Informe. <cite>AQuAS</cite></p>
+          <p class="auth"><b>Pérez-Troncoso, D.</b>, Climent, E., Ballesta, S., Chillarón, J. J., Llauradó Cabot, G., Vivanco-Hidalgo, R. M
+</p>
+          <p class="links"><button type="button" class="copy" hidden data-ok="Cita copiada" data-bad="No se pudo copiar" data-cite="Pérez-Troncoso, D., Climent, E., Ballesta, S., Chillarón, J. J., Llauradó Cabot, G., Vivanco-Hidalgo, R. M (2023). La càrrega futura de l&#39;excés de casos de diabetis mellitus de tipus 1 durant la pandèmia de COVID a Catalunya. AQuAS. https://scientiasalut.gencat.cat/handle/11351/10681">Copiar la cita<span class="vh">: La càrrega futura de l'excés de casos de diabetis mellitus de tipus 1 durant la pandèmia de COVID a Catalunya</span></button>
+          </p>
+        </li>
+        <li data-topics="systems">
+          <h4><a href="https://scientiasalut.gencat.cat/handle/11351/8999" lang="ca">Contraprestació per resultats: programes, indicadors, component territorial i transversalitat; informe de resposta ràpida</a></h4>
+          <p class="venue">Informe. <cite>AQuAS</cite></p>
+          <p class="auth"><b>Pérez-Troncoso, D.</b>, Pastells-Peiró, R., Vivanco-Hidalgo, R. M.
+</p>
+          <p class="links"><button type="button" class="copy" hidden data-ok="Cita copiada" data-bad="No se pudo copiar" data-cite="Pérez-Troncoso, D., Pastells-Peiró, R., Vivanco-Hidalgo, R. M. (2023). Contraprestació per resultats: programes, indicadors, component territorial i transversalitat; informe de resposta ràpida. AQuAS. https://scientiasalut.gencat.cat/handle/11351/8999">Copiar la cita<span class="vh">: Contraprestació per resultats: programes, indicadors, component territorial i transversalitat; informe de resposta ràpida</span></button>
+          </p>
+        </li>
+        <li data-topics="economic">
+          <h4><a href="https://scientiasalut.gencat.cat/handle/11351/9831" lang="ca">Guia per a la generació d’evidència amb dades del món real en l’avaluació de tecnologies sanitàries</a></h4>
+          <p class="venue">Informe. <cite>AQuAS</cite></p>
+          <p class="auth">Ruiz, J., Llinàs Mallol, L., Pastells-Peiró, R., <b>Pérez-Troncoso, D.</b>, Velasco-Regulez, B., Carreño, A. and Vivanco-Hidalgo, R.M.
+</p>
+          <p class="links"><button type="button" class="copy" hidden data-ok="Cita copiada" data-bad="No se pudo copiar" data-cite="Ruiz, J., Llinàs Mallol, L., Pastells-Peiró, R., Pérez-Troncoso, D., Velasco-Regulez, B., Carreño, A. and Vivanco-Hidalgo, R.M. (2023). Guia per a la generació d’evidència amb dades del món real en l’avaluació de tecnologies sanitàries. AQuAS. https://scientiasalut.gencat.cat/handle/11351/9831">Copiar la cita<span class="vh">: Guia per a la generació d’evidència amb dades del món real en l’avaluació de tecnologies sanitàries</span></button>
+          </p>
+        </li>
+      </ol>
+    </div>
+    <div class="year" data-year>
+      <h3>2022</h3>
+      <ol>
+        <li data-topics="preferences">
+          <h4><a href="https://doi.org/10.1016/j.jocm.2022.100357">Optimal sequential strategy to improve the precision of the estimators in a discrete choice experiment: A simulation study</a></h4>
+          <p class="venue">Artículo. <cite>Journal of Choice Modelling</cite>, 43, 100357</p>
+          <p class="auth"><b>Pérez-Troncoso, D.</b>
+</p>
+          <p class="links"><a href="/posts/OptSeq/">Código y datos</a><a href="https://www.scimagojr.com/journalsearch.php?q=21100246506&amp;tip=sid&amp;exact=no">Indicadores SJR</a><button type="button" class="copy" hidden data-ok="Cita copiada" data-bad="No se pudo copiar" data-cite="Pérez-Troncoso, D. (2022). Optimal sequential strategy to improve the precision of the estimators in a discrete choice experiment: A simulation study. Journal of Choice Modelling, 43, 100357. https://doi.org/10.1016/j.jocm.2022.100357">Copiar la cita<span class="vh">: Optimal sequential strategy to improve the precision of the estimators in a discrete choice experiment: A simulation study</span></button>
+          </p>
+        </li>
+        <li data-topics="economic">
+          <h4><a href="https://doi.org/10.1016/j.jval.2022.07.004">Challenges for economic evaluations of advanced therapy medicinal products: a systematic review</a></h4>
+          <p class="venue">Artículo. <cite>Value in Health</cite></p>
+          <p class="auth">Olry de Labry-Lima, A., Ponce-Polo, A., García-Mochón, L., Ortega-Ortega, M., <b>Pérez-Troncoso, D.</b>, Epstein, D.
+</p>
+          <p class="links"><a href="https://www.scimagojr.com/journalsearch.php?q=22377&amp;tip=sid&amp;exact=no">Indicadores SJR</a><button type="button" class="copy" hidden data-ok="Cita copiada" data-bad="No se pudo copiar" data-cite="Olry de Labry-Lima, A., Ponce-Polo, A., García-Mochón, L., Ortega-Ortega, M., Pérez-Troncoso, D., Epstein, D. (2022). Challenges for economic evaluations of advanced therapy medicinal products: a systematic review. Value in Health. https://doi.org/10.1016/j.jval.2022.07.004">Copiar la cita<span class="vh">: Challenges for economic evaluations of advanced therapy medicinal products: a systematic review</span></button>
+          </p>
+        </li>
+        <li data-topics="economic preferences">
+          <h4><a href="/posts/Tesis/" lang="es">El papel del análisis coste-beneficios en la toma de decisiones sanitarias</a></h4>
+          <p class="venue">Tesis. <cite>Universidad de Granada</cite>, cum laude</p>
+          <p class="auth"><b>Pérez-Troncoso, D.</b>
+</p>
+          <p class="links"><button type="button" class="copy" hidden data-ok="Cita copiada" data-bad="No se pudo copiar" data-cite="Pérez-Troncoso, D. (2022). El papel del análisis coste-beneficios en la toma de decisiones sanitarias. Universidad de Granada, cum laude. https://danielpereztr.github.io/posts/Tesis/">Copiar la cita<span class="vh">: El papel del análisis coste-beneficios en la toma de decisiones sanitarias</span></button>
+          </p>
+        </li>
+      </ol>
+    </div>
+    <div class="year" data-year>
+      <h3>2021</h3>
+      <ol>
+        <li data-topics="preferences">
+          <h4><a href="https://doi.org/10.1007/s40258-021-00647-3">Consumers' preferences and willingness to pay for personalised nutrition</a></h4>
+          <p class="venue">Artículo. <cite>Applied Health Economics and Health Policy</cite>, 19(5), 757-767</p>
+          <p class="auth"><b>Pérez-Troncoso, D.</b>, Epstein, D. M., &amp; Castañeda-García, J. A.
+</p>
+          <p class="links"><a href="https://www.scimagojr.com/journalsearch.php?q=27516&amp;tip=sid&amp;exact=no">Indicadores SJR</a><button type="button" class="copy" hidden data-ok="Cita copiada" data-bad="No se pudo copiar" data-cite="Pérez-Troncoso, D., Epstein, D. M., &amp; Castañeda-García, J. A. (2021). Consumers&#39; preferences and willingness to pay for personalised nutrition. Applied Health Economics and Health Policy, 19(5), 757-767. https://doi.org/10.1007/s40258-021-00647-3">Copiar la cita<span class="vh">: Consumers' preferences and willingness to pay for personalised nutrition</span></button>
+          </p>
+        </li>
+        <li data-topics="">
+          <h4><a href="https://dialnet.unirioja.es/servlet/articulo?codigo=8202989" lang="es">La empresa social: realidad de la economía social en España</a></h4>
+          <p class="venue">Artículo. <cite>REVESCO: revista de estudios cooperativos</cite>, (139), 61-70</p>
+          <p class="auth">Suárez, M. P., Torné, I. S., &amp; <b>Troncoso, D. P.</b>
+</p>
+          <p class="links"><a href="https://www.scimagojr.com/journalsearch.php?q=21100199128&amp;tip=sid&amp;exact=no">Indicadores SJR</a><button type="button" class="copy" hidden data-ok="Cita copiada" data-bad="No se pudo copiar" data-cite="Suárez, M. P., Torné, I. S., &amp; Troncoso, D. P. (2021). La empresa social: realidad de la economía social en España. REVESCO: revista de estudios cooperativos, (139), 61-70. https://dialnet.unirioja.es/servlet/articulo?codigo=8202989">Copiar la cita<span class="vh">: La empresa social: realidad de la economía social en España</span></button>
+          </p>
+        </li>
+      </ol>
+    </div>
+    <div class="empty" data-empty hidden><p>Ninguna publicación coincide. Prueba con otra palabra o quita los filtros.</p><button type="button" class="btn" data-reset>Quitar los filtros</button></div>
+  </div>
+</section>
+
+<section class="wrap sec" id="materiales">
+  <div class="head"><h2>Materiales</h2><p>Código, datos y docencia que puedes descargar o consultar.</p></div>
+  <ul class="rows">
+    <li><h3>Estrategia secuencial óptima en un DCE</h3><p>Código en R para replicar las simulaciones del artículo y Excel con los resultados.</p><p><a class="more" href="/download/constant_simulations.R" download>Simulaciones constantes (R)</a><a class="more" href="/download/non_constant_simulations.R" download>Simulaciones no constantes (R)</a><a class="more" href="/download/Results.xlsx" download>Resultados (Excel)</a></p></li>
+    <li><h3>Diseño de ejemplo de DCEtool</h3><p>La matriz de diseño que se usa en el tutorial.</p><p><a class="more" href="/download/design.xlsx" download>Diseño (Excel)</a></p></li>
+    <li><h3>Tesis doctoral</h3><p>Metodología para el cálculo de la disposición a pagar como estimador del valor monetario de una mejora en la salud.</p><p><a class="more" href="/download/tesis.pdf">Tesis (PDF, 4 MB)</a></p></li>
+    <li><h3>Probabilidad y Estadística</h3><p>Materiales didácticos para la asignatura del grado en Economía Digital y Marketing Digital de la UTAMED.</p><p><a class="more" href="https://019d825d-219e-a8f8-5574-226c24fbb048.share.connect.posit.cloud/">Abrir los materiales</a></p></li>
+  </ul>
+</section>
+
+<section class="wrap sec career">
+  <div class="head"><h2>Trayectoria</h2><p>Doctor cum laude en Economía de la Salud por la Universidad de Granada.</p><p><a class="btn" href="/CV/">Ver el CV completo</a></p></div>
+  <dl class="jobs">
+    <div><dt>2023 – presente</dt><dd><b>Consultor HEOR</b><br>Outcomes’10</dd></div>
+    <div><dt>2022 – 2023</dt><dd><b>Técnico de evaluación sanitaria</b><br>AQuAS</dd></div>
+    <div><dt>Abril y mayo de 2022</dt><dd><b>Profesor sustituto interino</b><br>Universidad de Granada</dd></div>
+    <div><dt>Sept. 2019 – julio 2022</dt><dd><b>Investigador</b><br>Universidad de Granada</dd></div>
+  </dl>
+</section>
+
+</main>
+<footer class="foot" id="contacto">
+  <div class="wrap foot-in">
+    <div>
+      <h2>Contacto</h2>
+      <p>Para consultas sobre las herramientas, los artículos o los datos.</p>
+      <p>¿Un error o una idea para DCEtool? <a href="https://github.com/danielpereztr/DCEtool/issues">Abre una incidencia en GitHub</a>.</p>
+    </div>
+    <ul class="contact">
+      <li><a class="mail" href="mailto:danielperez@ugr.es">danielperez@ugr.es</a></li>
+      <li><a href="https://github.com/danielpereztr">GitHub</a></li>
+      <li><a href="https://twitter.com/danielpereztr">Twitter</a></li>
+      <li><a href="/feed.xml">RSS</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,1 +1,184 @@
-<feed xmlns="http://www.w3.org/2005/Atom"> <id>https://danielpereztr.github.io/</id><title>Daniel Pérez</title><subtitle>Daniel Pérez Troncoso // Health Econ. PhD Student // UGR</subtitle> <updated>2026-04-12T15:47:25+00:00</updated> <author> <name>Daniel Pérez</name> <uri>https://danielpereztr.github.io/</uri> </author><link rel="self" type="application/atom+xml" href="https://danielpereztr.github.io/feed.xml"/><link rel="alternate" type="text/html" hreflang="en" href="https://danielpereztr.github.io/"/> <generator uri="https://jekyllrb.com/" version="4.2.2">Jekyll</generator> <rights> © 2026 Daniel Pérez </rights> <icon>/assets/img/favicons/favicon.ico</icon> <logo>/assets/img/favicons/favicon-96x96.png</logo> <entry><title>Un atlas pensado para quienes necesitan modelizar costes sanitarios</title><link href="https://danielpereztr.github.io/posts/ARS/" rel="alternate" type="text/html" title="Un atlas pensado para quienes necesitan modelizar costes sanitarios" /><published>2026-04-05T00:00:00+00:00</published> <updated>2026-04-05T00:00:00+00:00</updated> <id>https://danielpereztr.github.io/posts/ARS/</id> <content src="https://danielpereztr.github.io/posts/ARS/" /> <author> <name>{"name"=>false, "link"=>false}</name> </author> <category term="Recursos" /> <summary> Un atlas pensado para quienes necesitan modelizar costes sanitarios Una parte importante de los modelos económicos en salud depende de algo aparentemente sencillo: poner un coste razonable a los profesionales sanitarios. En la práctica, no siempre lo es. Para actividad hospitalaria, utilización de recursos o casuística clínica existen fuentes bastante conocidas y estructuradas. Ahí están, po... </summary> </entry> <entry><title>El papel del análisis coste-beneficios en la toma de decisiones sanitarias: Metodología para el cálculo de la disposición a pagar como estimador del valor monetario de una mejora en la salud</title><link href="https://danielpereztr.github.io/posts/Tesis/" rel="alternate" type="text/html" title="El papel del análisis coste-beneficios en la toma de decisiones sanitarias: Metodología para el cálculo de la disposición a pagar como estimador del valor monetario de una mejora en la salud" /><published>2022-07-11T00:00:00+00:00</published> <updated>2022-07-13T10:08:07+00:00</updated> <id>https://danielpereztr.github.io/posts/Tesis/</id> <content src="https://danielpereztr.github.io/posts/Tesis/" /> <author> <name>{"name"=>false, "link"=>false}</name> </author> <category term="Docs" /> <summary> </summary> </entry> <entry><title>DCEtool: Efficient and Accessible Discrete Choice Experiments</title><link href="https://danielpereztr.github.io/posts/DCEtool/" rel="alternate" type="text/html" title="DCEtool: Efficient and Accessible Discrete Choice Experiments" /><published>2022-04-08T00:00:00+00:00</published> <updated>2022-07-13T10:08:07+00:00</updated> <id>https://danielpereztr.github.io/posts/DCEtool/</id> <content src="https://danielpereztr.github.io/posts/DCEtool/" /> <author> <name>{"name"=>false, "link"=>false}</name> </author> <category term="Tutorial" /> <category term="Software" /> <category term="R" /> <summary> What is DCEtool and how to install it DCEtool is a R package to design, respond and analyze DCEs. DCEtool has been coded in R using the visual interface provided by the shiny package. DCEtool is available in the CRAN repository and can be easily installed typing the following code in R or RStudio. install.packages('DCEtool') library(DCEtool) Before running the previous code, shiny must be inst... </summary> </entry> <entry><title>(R Code &amp; Data) Optimal sequential strategy to improve the precision of the estimators in a discrete choice experiment: a simulation study</title><link href="https://danielpereztr.github.io/posts/OptSeq/" rel="alternate" type="text/html" title="(R Code &amp; Data) Optimal sequential strategy to improve the precision of the estimators in a discrete choice experiment: a simulation study" /><published>2022-04-06T00:00:00+00:00</published> <updated>2022-07-13T10:08:07+00:00</updated> <id>https://danielpereztr.github.io/posts/OptSeq/</id> <content src="https://danielpereztr.github.io/posts/OptSeq/" /> <author> <name>{"name"=>false, "link"=>false}</name> </author> <category term="Paper" /> <summary> R code to replicate the simulations Constant simulations: Download Non-constant simulations: Download Results Excel file with the results: Download </summary> </entry> </feed>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://danielpereztr.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://danielpereztr.github.io/" rel="alternate" type="text/html" hreflang="es" /><updated>2026-12-22T21:10:45+00:00</updated><id>https://danielpereztr.github.io/feed.xml</id><title type="html">Daniel Pérez Troncoso</title><subtitle>Economista de la salud. Consultor HEOR en Outcomes’10. Publicaciones, herramientas y materiales de evaluación económica y experimentos de elección discreta.</subtitle><author><name>Daniel Pérez Troncoso</name></author><entry xml:lang="es"><title type="html">Un atlas pensado para quienes necesitan modelizar costes sanitarios</title><link href="https://danielpereztr.github.io/posts/ARS/" rel="alternate" type="text/html" title="Un atlas pensado para quienes necesitan modelizar costes sanitarios" /><published>2026-04-05T00:00:00+00:00</published><updated>2026-04-05T00:00:00+00:00</updated><id>https://danielpereztr.github.io/posts/ARS</id><content type="html" xml:base="https://danielpereztr.github.io/posts/ARS/"><![CDATA[<p>Una parte importante de los modelos económicos en salud depende de algo aparentemente sencillo: poner un coste razonable a los profesionales sanitarios.</p>
+
+<p>En la práctica, no siempre lo es.</p>
+
+<p>Para actividad hospitalaria, utilización de recursos o casuística clínica existen fuentes bastante conocidas y estructuradas. Ahí están, por ejemplo, sistemas como el <strong>CMBD</strong> o bases de datos ampliamente utilizadas en investigación y gestión. Pero cuando lo que uno necesita es una referencia salarial pública y trazable para médicos, enfermeras, fisioterapeutas, TCAE o celadores, el panorama cambia bastante.</p>
+
+<p>No existe una base nacional clara, homogénea y fácilmente reutilizable para este tipo de costes salariales del personal sanitario público.</p>
+
+<p>Y eso obliga muchas veces a trabajar de una forma poco eficiente:</p>
+
+<ul>
+  <li>buscar documentos autonómicos uno a uno</li>
+  <li>localizar tablas retributivas entre anexos largos y heterogéneos</li>
+  <li>interpretar categorías no siempre equivalentes</li>
+  <li>decidir qué parte es fija, qué parte es variable y qué puede compararse de verdad</li>
+</ul>
+
+<p>Ese vacío es, en realidad, el origen del <strong>Atlas retributivo sanitario</strong>.</p>
+
+<h2 id="por-qué-nace-esta-herramienta">Por qué nace esta herramienta</h2>
+
+<p>La herramienta no surge principalmente para que un profesional consulte cuánto cobra, aunque también pueda servir para eso.</p>
+
+<p>Surge sobre todo desde una necesidad mucho más concreta: la de quienes trabajamos con <strong>modelos económicos, evaluaciones económicas, análisis de costes o planificación sanitaria</strong> y necesitamos una base razonable para valorar recursos humanos con algo más de consistencia.</p>
+
+<p>Cuando uno intenta construir un modelo serio, enseguida aparece el mismo problema: los datos salariales existen, pero están dispersos, publicados de forma distinta según la comunidad autónoma y rara vez preparados para comparación territorial.</p>
+
+<p>Por eso el objetivo del atlas ha sido muy específico:</p>
+
+<ul>
+  <li>reunir fuentes oficiales de las comunidades autónomas</li>
+  <li>armonizar categorías profesionales comparables</li>
+  <li>separar, cuando ha sido posible, los componentes salariales</li>
+  <li>construir una referencia anual usable para comparación</li>
+  <li>mantener siempre la trazabilidad documental</li>
+</ul>
+
+<p>No se trata de inventar una cifra media “bonita”, sino de ofrecer una base más útil para trabajar.</p>
+
+<h2 id="lo-que-aporta">Lo que aporta</h2>
+
+<p>Creo que el valor del atlas está menos en la visualización y más en el tipo de problema que intenta resolver.</p>
+
+<p>Lo relevante no es solo poder ver un mapa o un ranking. Lo relevante es disponer de una herramienta que ayude a responder preguntas como estas:</p>
+
+<ul>
+  <li>qué coste salarial de referencia usar para un médico especialista en una comunidad concreta</li>
+  <li>cómo cambia la referencia entre territorios</li>
+  <li>qué parte de la retribución está realmente documentada como fija</li>
+  <li>cuándo una cuantía incorpora elementos variables que conviene tratar con cautela en un modelo</li>
+</ul>
+
+<p>En ese sentido, el atlas intenta situarse en un punto intermedio entre el PDF original y la simplificación excesiva.</p>
+
+<h2 id="una-herramienta-para-trabajar-mejor-no-para-fingir-precisión">Una herramienta para trabajar mejor, no para fingir precisión</h2>
+
+<p>Al construir este tipo de base, la tentación más fácil sería rellenar huecos y forzar comparaciones perfectas.</p>
+
+<p>He preferido no hacerlo.</p>
+
+<p>Cuando una fuente permite reconstruir una referencia comparable, se hace. Cuando no, se documenta el límite. Y cuando un componente depende de factores no observables de forma homogénea, lo razonable es no esconder esa incertidumbre.</p>
+
+<p>Eso hace la herramienta menos cerrada de lo que sería una tabla “bonita”, pero bastante más útil para quien necesita trabajar con cuidado metodológico.</p>
+
+<h2 id="una-nota-importante">Una nota importante</h2>
+
+<p>El proceso de extracción y estructuración se ha realizado con ayuda de IA, bajo supervisión humana. Aun así, por el volumen de datos y la heterogeneidad de las fuentes, es posible que haya errores o decisiones discutibles en algunos casos.</p>
+
+<p>Precisamente por eso la herramienta intenta ser trazable: para que cada observación pueda revisarse, discutirse y, si hace falta, corregirse.</p>
+
+<h2 id="en-el-fondo-va-de-esto">En el fondo, va de esto</h2>
+
+<p>Va de intentar cubrir un hueco bastante concreto.</p>
+
+<p>Tenemos buenas fuentes para muchas cosas en sanidad, pero seguimos sin tener una base clara, pública y fácilmente reutilizable para <strong>costes salariales del personal sanitario</strong> con vocación comparativa.</p>
+
+<p>El atlas no resuelve por completo ese problema, pero sí intenta hacerlo un poco más manejable.</p>
+
+<p>Si trabajas con modelos, análisis de costes o evaluación económica, probablemente entiendas enseguida por qué hacía falta una herramienta así.</p>
+
+<p><a href="https://atlasretributivosanitario.github.io/">https://atlasretributivosanitario.github.io/</a></p>]]></content><author><name>Daniel Pérez Troncoso</name></author><summary type="html"><![CDATA[Por qué nace el Atlas retributivo sanitario, qué aporta y qué límites tiene.]]></summary></entry><entry xml:lang="es"><title type="html">El papel del análisis coste-beneficios en la toma de decisiones sanitarias</title><link href="https://danielpereztr.github.io/posts/Tesis/" rel="alternate" type="text/html" title="El papel del análisis coste-beneficios en la toma de decisiones sanitarias" /><published>2022-07-11T00:00:00+00:00</published><updated>2022-07-11T00:00:00+00:00</updated><id>https://danielpereztr.github.io/posts/Tesis</id><content type="html" xml:base="https://danielpereztr.github.io/posts/Tesis/"><![CDATA[<p><a href="/download/tesis.pdf" class="btn">Abrir la tesis (PDF, 4 MB)</a></p>
+
+<iframe class="pdf" src="/download/tesis.pdf" title="Tesis doctoral en PDF" loading="lazy"></iframe>]]></content><author><name>Daniel Pérez Troncoso</name></author><summary type="html"><![CDATA[Tesis doctoral de Daniel Pérez Troncoso, Universidad de Granada, 2022.]]></summary></entry><entry xml:lang="en"><title type="html">DCEtool: Efficient and Accessible Discrete Choice Experiments</title><link href="https://danielpereztr.github.io/posts/DCEtool/" rel="alternate" type="text/html" title="DCEtool: Efficient and Accessible Discrete Choice Experiments" /><published>2022-04-08T00:00:00+00:00</published><updated>2022-04-08T00:00:00+00:00</updated><id>https://danielpereztr.github.io/posts/DCEtool</id><content type="html" xml:base="https://danielpereztr.github.io/posts/DCEtool/"><![CDATA[<ul id="markdown-toc">
+  <li><a href="#what-is-dcetool-and-how-to-install-it" id="markdown-toc-what-is-dcetool-and-how-to-install-it">What is DCEtool and how to install it</a></li>
+  <li><a href="#how-to-use-it" id="markdown-toc-how-to-use-it">How to use it</a>    <ul>
+      <li><a href="#design-settings" id="markdown-toc-design-settings">Design settings</a></li>
+      <li><a href="#design-matrix" id="markdown-toc-design-matrix">Design matrix</a></li>
+      <li><a href="#experimentation" id="markdown-toc-experimentation">Experimentation</a></li>
+      <li><a href="#survey" id="markdown-toc-survey">Survey</a></li>
+      <li><a href="#results" id="markdown-toc-results">Results</a></li>
+    </ul>
+  </li>
+  <li><a href="#found-a-bug-need-help-had-an-idea" id="markdown-toc-found-a-bug-need-help-had-an-idea">Found a bug? Need help? Had an idea?</a></li>
+</ul>
+
+<h2 id="what-is-dcetool-and-how-to-install-it">What is DCEtool and how to install it</h2>
+<p>DCEtool is a R package to design, respond and analyze DCEs. DCEtool has been coded in R using the visual interface provided by the shiny package. DCEtool is available in the CRAN repository and can be easily installed typing the following code in R or RStudio.</p>
+<div class="language-R highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">install.packages</span><span class="p">(</span><span class="s1">'DCEtool'</span><span class="p">)</span><span class="w">
+</span><span class="n">library</span><span class="p">(</span><span class="n">DCEtool</span><span class="p">)</span><span class="w">
+</span></code></pre></div></div>
+<p>Before running the previous code, shiny must be installed and activated:</p>
+<div class="language-R highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">install.packages</span><span class="p">(</span><span class="s1">'shiny'</span><span class="p">)</span><span class="w">
+</span><span class="n">library</span><span class="p">(</span><span class="s1">'shiny'</span><span class="p">)</span><span class="w">
+</span></code></pre></div></div>
+<p>Once shiny and DCEtool are installed and activated, the visual interface of DCEtool can be launched running the following code:</p>
+<div class="language-R highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">DCEtool</span><span class="p">()</span><span class="w">
+</span></code></pre></div></div>
+
+<h2 id="how-to-use-it">How to use it</h2>
+
+<h3 id="design-settings">Design settings</h3>
+<p>DCEtool has been design to be intuitive and easy to use. The interface is divided into seven tabs. To create a new DCE, the design characteristics must be entered in the ‘Design settings’ tab. First, type the number of attributes and then the number of levels in each attribute. Don’t worry about the names, you will be able to change them later.</p>
+
+<p><img src="/assets/img/resources/tutorial1.gif" alt="Entering the attributes and levels in the Design settings tab" width="1025" height="882" loading="lazy" /></p>
+
+<p>Once you click in the ‘Save attributes’ button, you will be asked to provide more information. Decide how many alternatives you want in each choice set. Then, decide how many choice sets will be presented to each respondent. Remember that you need at least l-k sets, where l is the total number of levels and k is the total number of attributes (+ 1 if you want an additional opt-out alternative in each choice set).</p>
+
+<p>Next, you can decide whether to use the bayesian approach (learn more about it in <a href="https://doi.org/10.1509%2Fjmkr.38.4.430.18904">Sándor &amp; Wedel (2001)</a>). Then, save the inputs using the button ‘Save settings’. The prior coefficients must come from a previous DCE with the same characteristics (if there is no pilot experiment, use the default vector of zeros - learn more in the introduction section of this <a href="https://doi.org/10.1016/j.jocm.2022.100357">article</a>). Then, you can ‘Save options’ and move to the ‘Design matrix’ tab.</p>
+
+<h3 id="design-matrix">Design matrix</h3>
+<p>In the ‘Design matrix’ tab, a table with the design matrix will be printed after clicking on the ‘Generate design’ button. Notice that you can save the design matrix, but it is recommended to do it after changing the names of the attributes and levels.</p>
+
+<p><img src="/assets/img/resources/tutorial2.gif" alt="Generating the design matrix in the Design matrix tab and naming the attributes and levels" width="1025" height="882" loading="lazy" /></p>
+
+<p>Click on ‘Name the attributes’ and give a name to each attribute in your design. Once you save the attribute names, you will be able to give a name to all levels inside one attribute. When all levels from all attributes have a name, a new button will appear under the main panel. By clicking it, you will change the column names in the design matrix. Notice that each attribute is missing one level in the columns of the design matrix to avoid multicollinearity when estimating the models.</p>
+
+<p>Next, the design can be saved as an Excel file. The Excel file can be saved to be loaded later. You can manually modify the file and DCEtool will read it correctly as long as there is consistency between all the specified parameters.</p>
+
+<p><img src="/assets/img/resources/tutorial3.gif" alt="Saving the design matrix as an Excel file" width="1025" height="882" loading="lazy" /></p>
+
+<p>You can download the design used in the example from <a href="/download/design.xlsx">here</a>.</p>
+
+<h3 id="experimentation">Experimentation</h3>
+<p>DCEtool can use your design settings to reproduce a discrete choice experiment. This functionality can be used for practice, to test the performance of a given experimental design, or to conduct research with a small number of respondents. First, move to the ‘Create a survey’ tab and write an introductory and end text. This text will be displayed at the beginning and at the end of the survey, so it can be used to give instructions to the respondent. The text has to be written in Markdown language, learn more <a href="https://www.markdownguide.org/basic-syntax/">here</a>, and will be dynamically rendered to the side to check its appearance.</p>
+
+<p><img src="/assets/img/resources/tutorial4.gif" alt="Writing the introductory and end texts of the survey in Markdown" width="1025" height="882" loading="lazy" /></p>
+
+<p>Then, you have to give a name to each alternative. Each time alternatives are presented, they will be labelled with the names you provide. In the main panel you will find a preview of the DCE.</p>
+
+<p><img src="/assets/img/resources/tutorial5.gif" alt="Naming the alternatives and previewing the choice set" width="1025" height="882" loading="lazy" /></p>
+
+<h3 id="survey">Survey</h3>
+<p>Next, you can launch a local survey. First, you will have to decide between three options: no serial approach, pure serial approach, five-by-five serial approach. The “No” option will present a usual DCE, where the same choice sets are repeated for all respondents. The “Bliemer &amp; Rose” option will present a serial DCE as described in this <a href="https://doi.org/10.1108/9781849507738-006">link</a>. In short, after each response a conditional logit will be estimated whose coefficients will be used to ‘tune’ the next DCE to the expected responses. Finally, the ‘Each 5 respondents’ options will carry out the above procedure but only after 5 new responses (see the theoretical basis <a href="https://doi.org/10.1016/j.jocm.2022.100357">here</a>).</p>
+
+<p><img src="/assets/img/resources/tutorial6.gif" alt="Launching the survey and answering the choice sets" width="1025" height="882" loading="lazy" /></p>
+
+<p>By clicking on ‘Launch the survey’, a pop-up with the survey will appear. The respondent can answer to all the questions by clicking on the radio buttons and the “Next” button. When the final text appears, the respondent can decide to end the survey or start a new survey.</p>
+
+<h3 id="results">Results</h3>
+<p>Only when the final text is displayed, you can close the survey pop-up and move to the ‘Results’ tab by clicking on the ‘Analyze the results’ button. Moving to the ‘Results’ tab in the middle of the survey may cause data loss. Once in the ‘Results’ tab, it is highly recommended to save the results. Once the file is saved, it can be loaded at any time to redo the estimations.</p>
+
+<p>To analyze the results, first use the ‘Price variable coding’ menu to create a new price variable. This variable will be required to estimate the willingness to pay. Note the appearance of the variable “cont_price” in the table in the main panel.</p>
+
+<p><img src="/assets/img/resources/tutorial7.gif" alt="Coding the price variable in the Results tab" width="1025" height="882" loading="lazy" /></p>
+
+<p>Then, you can move to the ‘Estimation’ submenu to analyze the results of the discrete choice experiment. First, the a conditional logit model can be easily estimated using the first option from the drop-down menu.</p>
+
+<p><img src="/assets/img/resources/tutorial8.gif" alt="Estimating a conditional logit model" width="1025" height="882" loading="lazy" /></p>
+
+<p>The same procedure can be followed to estimate a mixed logit model. The implementation of the mixed logit in R is very unpolished, so the program can sometimes crash. If it does, simplify the variable names in the results Excel file avoiding blank spaces and special of numeric characters.</p>
+
+<p><img src="/assets/img/resources/tutorial9.gif" alt="Estimating a mixed logit model" width="1025" height="882" loading="lazy" /></p>
+
+<p>Finally, DCEtool can be used to estimate the willingness to pay for each attribute’s level and make a graphical representation of the coefficients. In both cases, the last model estimated must be a conditional logit model, so first re-estimate the CLM. Then, the WTP and the graphical representation can be easily displayed.</p>
+
+<p><img src="/assets/img/resources/tutorial10.gif" alt="Displaying the willingness to pay and a chart of the coefficients" width="1025" height="882" loading="lazy" /></p>
+
+<h2 id="found-a-bug-need-help-had-an-idea">Found a bug? Need help? Had an idea?</h2>
+<p>Help me improve DCEtool by going to <a href="https://github.com/danielpereztr/DCEtool">https://github.com/danielpereztr/DCEtool</a> and opening a new issue.</p>]]></content><author><name>Daniel Pérez Troncoso</name></author><summary type="html"><![CDATA[Tutorial of DCEtool, an R package to design, respond and analyze discrete choice experiments.]]></summary></entry><entry xml:lang="en"><title type="html">(R Code &amp;amp; Data) Optimal sequential strategy to improve the precision of the estimators in a discrete choice experiment: a simulation study</title><link href="https://danielpereztr.github.io/posts/OptSeq/" rel="alternate" type="text/html" title="(R Code &amp;amp; Data) Optimal sequential strategy to improve the precision of the estimators in a discrete choice experiment: a simulation study" /><published>2022-04-06T00:00:00+00:00</published><updated>2022-04-06T00:00:00+00:00</updated><id>https://danielpereztr.github.io/posts/OptSeq</id><content type="html" xml:base="https://danielpereztr.github.io/posts/OptSeq/"><![CDATA[<h2 id="r-code-to-replicate-the-simulations">R code to replicate the simulations</h2>
+
+<ul>
+  <li><a href="/download/constant_simulations.R">Download the constant simulations (R)</a></li>
+  <li><a href="/download/non_constant_simulations.R">Download the non-constant simulations (R)</a></li>
+</ul>
+
+<h2 id="results">Results</h2>
+
+<ul>
+  <li><a href="/download/Results.xlsx">Download the results (Excel)</a></li>
+</ul>
+
+<h2 id="paper">Paper</h2>
+
+<p><a href="https://doi.org/10.1016/j.jocm.2022.100357">Read the paper in the Journal of Choice Modelling</a></p>]]></content><author><name>Daniel Pérez Troncoso</name></author><summary type="html"><![CDATA[R code to replicate the simulations, and an Excel file with the results.]]></summary></entry></feed>
