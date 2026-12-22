@@ -1,0 +1,60 @@
+{%- assign lang = page.lang | default: site.lang -%}
+{%- assign t = site.data.ui[lang] -%}
+{%- if lang == 'es' %}{% assign other = 'en' %}{% else %}{% assign other = 'es' %}{% endif -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'self'; frame-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#bfdff2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12303f" media="(prefers-color-scheme: dark)">
+{% seo %}
+{%- if page.alt_url %}
+<link rel="alternate" hreflang="{{ lang }}" href="{{ page.url | absolute_url }}">
+<link rel="alternate" hreflang="{{ other }}" href="{{ page.alt_url | absolute_url }}">
+{%- endif %}
+<link rel="icon" href="/assets/img/favicons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicons/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/assets/img/favicons/apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="/feed.xml">
+<link rel="preload" href="/assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v={{ site.time | date: '%s' }}">
+<script src="/assets/js/site.js?v={{ site.time | date: '%s' }}" defer></script>
+</head>
+<body class="is-{{ page.layout }}">
+<a class="skip" href="#main">{{ t.skip }}</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="name" href="{{ t.home }}"{% if page.url == t.home %} aria-current="page"{% endif %}>Daniel Pérez</a>
+    <nav aria-label="{{ t.nav_label }}">
+      <a href="{{ t.home }}#{{ t.tools | slugify }}">{{ t.tools }}</a>
+      <a href="{{ t.home }}#{{ t.pubs | slugify }}">{{ t.pubs }}</a>
+      <a href="{{ t.home }}#{{ t.materials | slugify }}">{{ t.materials }}</a>
+      <a href="{{ t.cv }}"{% if page.url == t.cv %} aria-current="page"{% endif %}>CV</a>
+    </nav>
+    <a class="lang" href="{{ page.alt_url | default: site.data.ui[other].home }}" lang="{{ other }}" hreflang="{{ other }}">{{ t.switch }}</a>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+{{ content }}
+</main>
+<footer class="foot" id="{{ t.contact | slugify }}">
+  <div class="wrap foot-in">
+    <div>
+      <h2>{{ t.contact }}</h2>
+      <p>{{ t.contact_text }}</p>
+      <p>{{ t.bugs }} <a href="https://github.com/danielpereztr/DCEtool/issues">{{ t.bugs_link }}</a>.</p>
+    </div>
+    <ul class="contact">
+      <li><a class="mail" href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+      <li><a href="https://github.com/danielpereztr">GitHub</a></li>
+      <li><a href="https://twitter.com/danielpereztr">Twitter</a></li>
+      <li><a href="/feed.xml">RSS</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

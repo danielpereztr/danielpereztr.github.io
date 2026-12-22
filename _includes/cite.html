@@ -1,0 +1,1 @@
+{%- assign p = include.p -%}{{ p.authors | escape }} ({{ p.year }}). {{ p.title | escape }}. {{ p.venue | escape }}{% if p.detail %}, {{ p.detail | escape }}{% endif %}. {% if p.type == 'thesis' %}{{ p.url | absolute_url }}{% else %}{{ p.url }}{% endif -%}

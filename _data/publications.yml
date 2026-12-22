@@ -1,0 +1,97 @@
+# Cada entrada aparece en la portada (ES y EN) y en el CV. Orden: la más reciente primero.
+# type: paper | report | thesis · topics: economic, preferences, systems (vacío = solo en «Todas»)
+- year: 2024
+  type: paper
+  topics: [preferences, systems]
+  title: "Public Acceptance Of Measures To Control Infectious Diseases Under Different Scenarios Of Severity And Transmissibility"
+  authors: "Epstein, D., Pérez-Troncoso, D., Ruiz-Adame, M. and Castañeda, J.A."
+  venue: "Value in Health"
+  url: https://doi.org/10.1016/j.jval.2024.01.021
+  sjr: 22377
+- year: 2023
+  type: paper
+  topics: [economic]
+  title: "Cost-effectiveness of carotid endarterectomy in symptomatic patients"
+  authors: "Perez-Troncoso, D., Epstein, D., Davies, A. H., & Thapar, A."
+  venue: "British Journal of Surgery"
+  detail: "110(2), 193-199"
+  url: https://doi.org/10.1093/bjs/znac386
+  sjr: 20996
+- year: 2023
+  type: paper
+  topics: [economic]
+  title: "INES: Interactive tool for construction and extrapolation of partitioned survival models"
+  authors: "Gimeno-Ballester, V., Perez-Troncoso, D., Olry-Labry, A. and Epstein, D."
+  venue: "Cost Effectiveness and Resource Allocation"
+  url: https://doi.org/10.1186/s12962-023-00456-6
+  sjr: 21100233600
+- year: 2023
+  type: report
+  lang: ca
+  topics: [systems]
+  title: "La càrrega futura de l'excés de casos de diabetis mellitus de tipus 1 durant la pandèmia de COVID a Catalunya"
+  authors: "Pérez-Troncoso, D., Climent, E., Ballesta, S., Chillarón, J. J., Llauradó Cabot, G., Vivanco-Hidalgo, R. M"
+  venue: "AQuAS"
+  url: https://scientiasalut.gencat.cat/handle/11351/10681
+- year: 2023
+  type: report
+  lang: ca
+  topics: [systems]
+  title: "Contraprestació per resultats: programes, indicadors, component territorial i transversalitat; informe de resposta ràpida"
+  authors: "Pérez-Troncoso, D., Pastells-Peiró, R., Vivanco-Hidalgo, R. M."
+  venue: "AQuAS"
+  url: https://scientiasalut.gencat.cat/handle/11351/8999
+- year: 2023
+  type: report
+  lang: ca
+  topics: [economic]
+  title: "Guia per a la generació d’evidència amb dades del món real en l’avaluació de tecnologies sanitàries"
+  authors: "Ruiz, J., Llinàs Mallol, L., Pastells-Peiró, R., Pérez-Troncoso, D., Velasco-Regulez, B., Carreño, A. and Vivanco-Hidalgo, R.M."
+  venue: "AQuAS"
+  url: https://scientiasalut.gencat.cat/handle/11351/9831
+- year: 2022
+  type: paper
+  topics: [preferences]
+  title: "Optimal sequential strategy to improve the precision of the estimators in a discrete choice experiment: A simulation study"
+  authors: "Pérez-Troncoso, D."
+  venue: "Journal of Choice Modelling"
+  detail: "43, 100357"
+  url: https://doi.org/10.1016/j.jocm.2022.100357
+  sjr: 21100246506
+  extra: { url: /posts/OptSeq/, es: "Código y datos", en: "Code and data" }
+- year: 2022
+  type: paper
+  topics: [economic]
+  title: "Challenges for economic evaluations of advanced therapy medicinal products: a systematic review"
+  authors: "Olry de Labry-Lima, A., Ponce-Polo, A., García-Mochón, L., Ortega-Ortega, M., Pérez-Troncoso, D., Epstein, D."
+  venue: "Value in Health"
+  url: https://doi.org/10.1016/j.jval.2022.07.004
+  sjr: 22377
+- year: 2022
+  type: thesis
+  lang: es
+  topics: [economic, preferences]
+  title: "El papel del análisis coste-beneficios en la toma de decisiones sanitarias"
+  authors: "Pérez-Troncoso, D."
+  venue: "Universidad de Granada"
+  detail: "cum laude"
+  url: /posts/Tesis/
+- year: 2021
+  type: paper
+  topics: [preferences]
+  title: "Consumers' preferences and willingness to pay for personalised nutrition"
+  authors: "Pérez-Troncoso, D., Epstein, D. M., & Castañeda-García, J. A."
+  venue: "Applied Health Economics and Health Policy"
+  detail: "19(5), 757-767"
+  url: https://doi.org/10.1007/s40258-021-00647-3
+  sjr: 27516
+- year: 2021
+  type: paper
+  lang: es
+  topics: []
+  title: "La empresa social: realidad de la economía social en España"
+  authors: "Suárez, M. P., Torné, I. S., & Troncoso, D. P."
+  venue: "REVESCO: revista de estudios cooperativos"
+  detail: "(139), 61-70"
+  url: https://dialnet.unirioja.es/servlet/articulo?codigo=8202989
+  sjr: 21100199128

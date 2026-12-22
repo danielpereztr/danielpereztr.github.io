@@ -1,0 +1,26 @@
+---
+layout: default
+---
+{%- assign l = page.lang -%}{%- assign t = site.data.ui[l] -%}{%- assign cv = site.data.cv -%}
+<div class="wrap cv">
+  <header class="phead">
+    <h1>{{ t.cv_title }}</h1>
+    <p class="role">Daniel Pérez Troncoso. {{ t.path_text }}</p>
+    <p class="acts"><button type="button" class="btn" data-print hidden>{{ t.print }}</button></p>
+  </header>
+  <section><h2>{{ t.bio }}</h2><div class="prose">{% if l == 'es' %}{% capture b %}{% include bio-es.md %}{% endcapture %}{% else %}{% capture b %}{% include bio-en.md %}{% endcapture %}{% endif %}{{ b | markdownify }}</div></section>
+  <section><h2>{{ t.jobs }}</h2>
+    <dl class="jobs">{% for j in cv.jobs %}<div><dt>{{ j[l][0] }}</dt><dd><b>{{ j[l][1] }}</b><br>{{ j.org }}</dd></div>{% endfor %}</dl></section>
+  <section><h2>{{ t.edu }}</h2>
+    <dl class="jobs">{% for j in cv.education %}<div><dt>{{ j[l][0] }}</dt><dd><b>{{ j[l][1] }}</b><br>{{ j.org }}</dd></div>{% endfor %}</dl></section>
+  {%- assign kinds = "paper,thesis,report" | split: "," %}
+  {%- for k in kinds %}
+  <section><h2>{% if k == 'paper' %}{{ t.papers }}{% elsif k == 'report' %}{{ t.reports }}{% else %}{{ t.thesis }}{% endif %}</h2>
+    <ul class="cites">{% assign ps = site.data.publications | where: "type", k %}{% for p in ps %}
+      <li>{% include authors.html a=p.authors %} ({{ p.year }}). <a href="{{ p.url }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.title }}</a>. <cite>{{ p.venue }}</cite>{% if p.detail %}, {{ p.detail }}{% endif %}.{% if p.sjr %} <a class="sjr" href="https://www.scimagojr.com/journalsearch.php?q={{ p.sjr }}&amp;tip=sid&amp;exact=no">{{ t.sjr }}</a>{% endif %}</li>{% endfor %}
+    </ul></section>
+  {%- endfor %}
+  <section><h2>{{ t.software }}</h2><ul class="cites">{% for s in cv.software %}<li><a href="{{ s.url }}">{{ s.cite }}</a></li>{% endfor %}</ul></section>
+  <section><h2>{{ t.skills }}</h2><dl class="pairs">{% for s in cv.skills %}<div><dt>{{ s[l] }}</dt><dd>{{ s.v }}{% if l == 'es' %}&nbsp;{% endif %}%</dd></div>{% endfor %}</dl></section>
+  <section><h2>{{ t.languages }}</h2><dl class="pairs">{% for s in cv.languages %}<div><dt>{{ s[l][0] }}</dt><dd>{{ s[l][1] }}</dd></div>{% endfor %}</dl></section>
+</div>

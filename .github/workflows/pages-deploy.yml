@@ -1,29 +1,31 @@
-name: 'Automatic build'
+name: Publicar la web
+
 on:
   push:
-    branches:
-      - main
-    paths-ignore:
-      - .gitignore
-      - README.md
-      - LICENSE
+    branches: [main]
+    paths-ignore: [.gitignore, README.md, LICENSE, PRODUCT.md, DESIGN.md]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
 
 jobs:
-  continuous-delivery:
-
+  publicar:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 10
+    env:
+      LANG: C.UTF-8
+      JEKYLL_ENV: production
     steps:
-      - name: Checkout
-        uses: actions/checkout@v2
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
         with:
-          fetch-depth: 0  # for posts's lastmod
-
-      - name: Setup Ruby
-        uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: 2.7
+          ruby-version: '3.3'
           bundler-cache: true
-
-      - name: Deploy
-        run: bash tools/deploy.sh
+      - run: bundle exec jekyll build
+      - run: bundle exec htmlproofer _site --disable-external --ignore-files "/survey.html/,/dce_MEIM/"
+      - run: bash tools/deploy.sh

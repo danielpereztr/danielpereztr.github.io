@@ -1,0 +1,25 @@
+jobs:
+  - { es: ["2023 – presente", "Consultor HEOR"], en: ["2023 – present", "HEOR Consultant"], org: "Outcomes’10" }
+  - { es: ["2022 – 2023", "Técnico de evaluación sanitaria"], en: ["2022 – 2023", "HTA technician"], org: "AQuAS" }
+  - { es: ["Abril y mayo de 2022", "Profesor sustituto interino"], en: ["April – May 2022", "Lecturer"], org: "Universidad de Granada" }
+  - { es: ["Sept. 2019 – julio 2022", "Investigador"], en: ["Sept 2019 – July 2022", "Researcher"], org: "Universidad de Granada" }
+education:
+  - { es: ["2019 – 2022", "Doctorado en Economía Pública - Salud (cum laude)"], en: ["2019 – 2022", "PhD Public Economics - Health (cum laude)"], org: "Universidad de Granada" }
+  - { es: ["2018 – 2019", "Máster en Economía / Economics"], en: ["2018 – 2019", "Master in Economics"], org: "Universidad de Granada" }
+  - { es: ["2014 – 2018", "Grado en Economía"], en: ["2014 – 2018", "Degree in Economics"], org: "Universidad de Sevilla" }
+software:
+  - { cite: "Pérez-Troncoso, D. (2022). DCEmgmt: DCE Data Reshaping and Processing", url: "https://cran.r-project.org/package=DCEmgmt" }
+  - { cite: "Pérez-Troncoso, D. (2021). DCEtool: Efficient and Accessible Discrete Choice Experiments", url: "https://cran.r-project.org/package=DCEtool" }
+  - { cite: "Epstein, D. M., Pérez-Troncoso, D. (2021). ICER tool", url: "https://icertool.shinyapps.io/ICERtool/" }
+skills:
+  - { es: "Programación y estadística en R y RStudio", en: "Programming and statistics in R and RStudio", v: 100 }
+  - { es: "Estadística con Stata", en: "Statistics with Stata", v: 95 }
+  - { es: "Modelos coste-efectividad (utilidad)", en: "Cost-effectiveness/utility models", v: 95 }
+  - { es: "Modelización y tratamiento de datos en Excel y VBA", en: "Modelling and data management in Excel with VBA", v: 95 }
+  - { es: "Ofimática en general", en: "General office software", v: 95 }
+  - { es: "Windows y Linux", en: "Windows and Linux", v: 90 }
+  - { es: "HTML, CSS, Joomla, Wordpress y otros", en: "HTML, CSS, Joomla, Wordpress and other", v: 70 }
+  - { es: "Python", en: "Python", v: 50 }
+languages:
+  - { es: ["Español", "Nativo"], en: ["Spanish", "Native"] }
+  - { es: ["Inglés", "C2 Cambridge"], en: ["English", "C2 Cambridge"] }

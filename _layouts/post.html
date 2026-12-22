@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{%- assign t = site.data.ui[page.lang] -%}
+<article class="wrap post">
+  <header class="phead">
+    <h1>{{ page.title }}</h1>
+    {%- if page.subtitle %}<p class="role">{{ page.subtitle }}</p>{% endif %}
+    {%- assign m = page.date | date: "%-m" | minus: 1 -%}
+    {%- if page.lang == 'es' %}{% assign ms = "enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre" | split: "," %}{% assign d = page.date | date: "%-d" | append: " de " | append: ms[m] | append: " de " %}{% else %}{% assign d = page.date | date: "%-d %B " %}{% endif %}
+    <p class="date"><time datetime="{{ page.date | date_to_xmlschema }}">{{ d }}{{ page.date | date: "%Y" }}</time></p>
+  </header>
+  <div class="prose">{{ content }}</div>
+  <p class="backp"><a class="more" href="{{ t.home }}">{{ t.back }}</a></p>
+</article>

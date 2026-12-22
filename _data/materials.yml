@@ -1,0 +1,18 @@
+- name: { es: "Estrategia secuencial óptima en un DCE", en: "Optimal sequential strategy in a DCE" }
+  text: { es: "Código en R para replicar las simulaciones del artículo y Excel con los resultados.", en: "R code to replicate the simulations in the paper, and an Excel file with the results." }
+  links:
+    - { url: /download/constant_simulations.R, es: "Simulaciones constantes (R)", en: "Constant simulations (R)", dl: true }
+    - { url: /download/non_constant_simulations.R, es: "Simulaciones no constantes (R)", en: "Non-constant simulations (R)", dl: true }
+    - { url: /download/Results.xlsx, es: "Resultados (Excel)", en: "Results (Excel)", dl: true }
+- name: { es: "Diseño de ejemplo de DCEtool", en: "DCEtool example design" }
+  text: { es: "La matriz de diseño que se usa en el tutorial.", en: "The design matrix used in the tutorial." }
+  links:
+    - { url: /download/design.xlsx, es: "Diseño (Excel)", en: "Design (Excel)", dl: true }
+- name: { es: "Tesis doctoral", en: "Doctoral thesis" }
+  text: { es: "Metodología para el cálculo de la disposición a pagar como estimador del valor monetario de una mejora en la salud.", en: "Method for calculating willingness to pay as an estimator of the monetary value of a health improvement. In Spanish." }
+  links:
+    - { url: /download/tesis.pdf, es: "Tesis (PDF, 4 MB)", en: "Thesis (PDF, 4 MB)" }
+- name: { es: "Probabilidad y Estadística", en: "Probability and Statistics" }
+  text: { es: "Materiales didácticos para la asignatura del grado en Economía Digital y Marketing Digital de la UTAMED.", en: "Teaching materials for the course in the Digital Economy and Digital Marketing degree at UTAMED. In Spanish." }
+  links:
+    - { url: "https://019d825d-219e-a8f8-5574-226c24fbb048.share.connect.posit.cloud/", es: "Abrir los materiales", en: "Open the materials" }
