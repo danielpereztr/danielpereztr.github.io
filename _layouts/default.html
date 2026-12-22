@@ -9,8 +9,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#bfdff2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#12303f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#a5d3f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b2433" media="(prefers-color-scheme: dark)">
 {% seo %}
 {%- if page.alt_url %}
 <link rel="alternate" hreflang="{{ lang }}" href="{{ page.url | absolute_url }}">
@@ -27,7 +27,7 @@
 <body class="is-{{ page.layout }}">
 <a class="skip" href="#main">{{ t.skip }}</a>
 <header class="top">
-  <div class="wrap top-in">
+  <div class="top-in glass">
     <a class="name" href="{{ t.home }}"{% if page.url == t.home %} aria-current="page"{% endif %}>Daniel Pérez</a>
     <nav aria-label="{{ t.nav_label }}">
       <a href="{{ t.home }}#{{ t.pubs | slugify }}">{{ t.pubs }}</a>
@@ -49,7 +49,7 @@
       <p>{{ t.bugs }} <a href="https://github.com/danielpereztr/DCEtool/issues">{{ t.bugs_link }}</a>.</p>
     </div>
     <ul class="contact">
-      <li><a class="mail" href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+      <li><button type="button" class="mail" hidden data-m="736c44544e4a41487f23242f3a3473010801">{{ t.mail_show }}</button><noscript>{{ t.mail_nojs }}</noscript></li>
       <li><a href="https://github.com/danielpereztr">GitHub</a></li>
       <li><a href="https://twitter.com/danielpereztr">Twitter</a></li>
       <li><a href="/feed.xml">RSS</a></li>

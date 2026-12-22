@@ -40,6 +40,24 @@
     });
   }
 
+  // El correo va cifrado en el HTML y solo se descifra cuando alguien lo pide.
+  for (const b of $$('[data-m]')) {
+    show(b);
+    b.addEventListener('click', () => {
+      const m = b.dataset.m.match(/../g).map((h, i) => String.fromCharCode(parseInt(h, 16) ^ (23 + i * 5) % 127)).join('');
+      const a = document.createElement('a');
+      a.className = 'mail'; a.href = `mailto:${m}`; a.textContent = m;
+      b.replaceWith(a); a.focus();
+    });
+  }
+
+  // Las curvas de FORECAST se dibujan la primera vez que se ven.
+  const fc = $('[data-draw]');
+  if (fc && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    fc.classList.add('wait');
+    new IntersectionObserver(([e], o) => { if (e.isIntersecting) { fc.classList.replace('wait', 'draw'); o.disconnect(); } }, { threshold: 0.35 }).observe(fc);
+  }
+
   for (const b of $$('[data-print]')) { show(b); b.addEventListener('click', () => window.print()); }
 
   // Retira el service worker de la web anterior en visitantes que ya lo tenían.

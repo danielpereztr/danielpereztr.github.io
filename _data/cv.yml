@@ -1,11 +1,11 @@
 jobs:
-  - { es: ["Abril de 2023 – presente", "Principal, Economía de la Salud"], en: ["April 2023 – present", "Principal, Health Economics"], org: "Outcomes’10, a ProductLife Group Company" }
+  - { es: ["Abril de 2023 – presente", "Senior Health Economist"], en: ["April 2023 – present", "Senior Health Economist"], org: "Outcomes’10, a ProductLife Group Company" }
   - { es: ["2025 – presente", "Profesor de Probabilidad y Estadística"], en: ["2025 – present", "Lecturer in Probability and Statistics"], org: "Universidad Tecnológica Atlántico-Mediterráneo (UTAMED)" }
   - { es: ["Oct. 2022 – abril 2023", "Técnico de evaluación económica de tecnologías sanitarias"], en: ["Oct 2022 – April 2023", "Health technology assessment technician, economic evaluation"], org: "Agència de Qualitat i Avaluació Sanitàries de Catalunya (AQuAS)" }
   - { es: ["Abril – mayo 2022", "Profesor sustituto interino de Microeconomía"], en: ["April – May 2022", "Lecturer in Microeconomics"], org: "Universidad de Granada" }
   - { es: ["Sept. 2019 – agosto 2022", "Investigador"], en: ["Sept 2019 – August 2022", "Researcher"], org: "Universidad de Granada" }
 projects:
-  - { es: ["2026", "Investigador principal"], en: ["2026", "Principal investigator"], name: "FORECAST: generación de herramientas para la modelización y extrapolación de datos para la evaluación económica de tecnologías sanitarias", org: "UTAMED" }
+  - { es: ["2026", "Investigador principal"], en: ["2026", "Principal investigator"], name: "FORECAST: generación de herramientas para la modelización y extrapolación de datos para la evaluación económica de tecnologías sanitarias", org: "UTAMED, Programa de Ayudas a la Investigación Javier Imbroda", url: "https://fwdcast.github.io/" }
   - { es: ["2020 – 2023", "Apoyo metodológico, recolección de evidencia y modelización"], en: ["2020 – 2023", "Methodological support, evidence collection and modelling"], name: "Cost-Effectiveness of Advanced Therapy Medicinal Products (CEAT)", org: "Ministerio de Ciencia e Innovación", url: "https://www.ugr.es/~ceat/index-es.html" }
   - { es: ["2019 – 2022", "Apoyo estadístico"], en: ["2019 – 2022", "Statistical support"], name: "Paraplegia Prevention in Aortic Aneurysm Repair by Thoracoabdominal Staging with Minimally-Invasive Segmental Artery Coil-Embolization (PAPAartis)", org: "Unión Europea" }
 education:
@@ -13,6 +13,7 @@ education:
   - { es: ["2018 – 2019", "Máster en Economía / Economics"], en: ["2018 – 2019", "Master in Economics"], org: "Universidad de Granada" }
   - { es: ["2014 – 2018", "Grado en Economía"], en: ["2014 – 2018", "Degree in Economics"], org: "Universidad de Sevilla" }
 software:
+  - { cite: "Proyecto FORECAST (2026). FORECAST: ajuste y extrapolación de curvas de supervivencia", url: "https://fwdcast.github.io/" }
   - { cite: "Pérez-Troncoso, D. (2022). DCEmgmt: DCE Data Reshaping and Processing", url: "https://cran.r-project.org/package=DCEmgmt" }
   - { cite: "Pérez-Troncoso, D. (2021). DCEtool: Efficient and Accessible Discrete Choice Experiments", url: "https://cran.r-project.org/package=DCEtool" }
   - { cite: "Epstein, D. M., Pérez-Troncoso, D. (2022). icertool: Calculate and Plot ICER", url: "https://cran.r-project.org/package=icertool" }

@@ -1,5 +1,14 @@
 es:
-  intro: "Evaluación económica, preferencias y modelos de decisión. Principal en Outcomes’10 y profesor en la UTAMED."
+  mail_show: "Mostrar mi correo"
+  mail_nojs: "El correo solo se muestra con JavaScript, para evitar el spam. También puedes escribirme por Twitter o GitHub."
+  fc_text: "Proyecto que dirijo para crear una aplicación abierta y gratuita que ajusta curvas paramétricas a datos de supervivencia y extrapola más allá del seguimiento del ensayo. Para Windows y Linux."
+  fc_fund: "Financiado por el Programa de Ayudas a la Investigación Javier Imbroda, de UTAMED."
+  fc_a: "Ir a FORECAST"
+  fc_b: "Leer la memoria (PDF)"
+  fc_km: "Observado, 24 meses"
+  fc_fit: ["Exponencial", "Weibull", "Log-logística", "Log-normal"]
+  fc_note: "Ilustración con datos simulados: cuatro ajustes a los mismos datos, extrapolados a 60 meses."
+  intro: "Evaluación económica, preferencias y modelos de decisión. Senior Health Economist en Outcomes’10 y profesor en la UTAMED."
   cta1: "Ver las publicaciones"
   cta2: "Ver el CV"
   pause: "Pausar la animación"
@@ -69,7 +78,16 @@ es:
   c_org: "Institución"
   print: "Imprimir o guardar en PDF"
 en:
-  intro: "Economic evaluation, preferences and decision models. Principal at Outcomes’10 and lecturer at UTAMED."
+  mail_show: "Show my email"
+  mail_nojs: "The email address only appears with JavaScript, to avoid spam. You can also reach me on Twitter or GitHub."
+  fc_text: "A project I lead to build a free, open application that fits parametric curves to survival data and extrapolates beyond trial follow-up. For Windows and Linux."
+  fc_fund: "Funded by UTAMED’s Javier Imbroda research grant programme. Website in Spanish."
+  fc_a: "Go to FORECAST"
+  fc_b: "Read the project report (PDF)"
+  fc_km: "Observed, 24 months"
+  fc_fit: ["Exponential", "Weibull", "Log-logistic", "Log-normal"]
+  fc_note: "Illustration with simulated data: four fits to the same data, extrapolated to 60 months."
+  intro: "Economic evaluation, preferences and decision models. Senior Health Economist at Outcomes’10 and lecturer at UTAMED."
   cta1: "See the publications"
   cta2: "See the CV"
   pause: "Pause the animation"
