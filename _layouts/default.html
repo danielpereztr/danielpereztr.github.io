@@ -30,8 +30,8 @@
   <div class="wrap top-in">
     <a class="name" href="{{ t.home }}"{% if page.url == t.home %} aria-current="page"{% endif %}>Daniel Pérez</a>
     <nav aria-label="{{ t.nav_label }}">
-      <a href="{{ t.home }}#{{ t.tools | slugify }}">{{ t.tools }}</a>
       <a href="{{ t.home }}#{{ t.pubs | slugify }}">{{ t.pubs }}</a>
+      <a href="{{ t.home }}#{{ t.tools | slugify }}">{{ t.tools }}</a>
       <a href="{{ t.home }}#{{ t.materials | slugify }}">{{ t.materials }}</a>
       <a href="{{ t.cv }}"{% if page.url == t.cv %} aria-current="page"{% endif %}>CV</a>
     </nav>

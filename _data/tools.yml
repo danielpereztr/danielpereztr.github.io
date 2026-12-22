@@ -1,19 +1,31 @@
-# Listado compacto de herramientas de la portada. El Atlas y DCEtool se destacan aparte en _layouts/home.html.
+# Listado compacto de herramientas de la portada. DCEtool se destaca aparte en _layouts/home.html.
+- name: { es: "INES", en: "INES" }
+  text: { es: "Herramienta interactiva para construir y extrapolar modelos de supervivencia particionada. Se explica en el artículo de 2023.", en: "Interactive tool to build and extrapolate partitioned survival models. Described in the 2023 paper." }
+  url: https://doi.org/10.1186/s12962-023-00456-6
+  action: { es: "Leer el artículo", en: "Read the paper" }
+- name: { es: "icertool", en: "icertool" }
+  text: { es: "Calcula y representa la razón coste-efectividad incremental y la frontera de eficiencia. Paquete de R y aplicación web en Shiny.", en: "Calculates and plots the incremental cost-effectiveness ratio and the efficiency frontier. R package and Shiny web app." }
+  url: https://icertool.shinyapps.io/ICERtool/
+  action: { es: "Abrir la aplicación", en: "Open the app" }
+  url2: https://cran.r-project.org/package=icertool
+  action2: { es: "Ver en CRAN", en: "View on CRAN" }
+- name: { es: "DCEmgmt", en: "DCEmgmt" }
+  text: { es: "Paquete de R para reestructurar y procesar datos de experimentos de elección discreta.", en: "R package for reshaping and processing data from discrete choice experiments." }
+  url: https://cran.r-project.org/package=DCEmgmt
+  action: { es: "Ver en CRAN", en: "View on CRAN" }
 - name: { es: "Modelo coste-efectividad en Google Sheets", en: "Cost-effectiveness model in Google Sheets" }
   text:
     es: "Demuestra que Google Sheets puede con un modelo farmacoeconómico igual que Excel. Tres estados (sano, enfermo, muerto), costes y AVAC a lo largo de la vida de los pacientes, RCEI y análisis de sensibilidad probabilístico con macros."
     en: "Demonstration that Google Sheets is as capable as Microsoft Excel for pharmacoeconomic models. Three states (healthy, sick, dead), lifetime costs and QALYs, the ICER, and a probabilistic sensitivity analysis run with Google Sheets macros."
   url: https://docs.google.com/spreadsheets/d/12KhKPPLDmv5_ZqewUUGz4YmaTT6nAWf8MVIb_579WwA/edit?usp=sharing
   action: { es: "Abrir la hoja", en: "Open the sheet" }
-- name: { es: "ICER tool", en: "ICER tool" }
-  text: { es: "Aplicación web en Shiny. Epstein y Pérez-Troncoso, 2021.", en: "Web application in Shiny. Epstein and Pérez-Troncoso, 2021." }
-  url: https://icertool.shinyapps.io/ICERtool/
-  action: { es: "Abrir la aplicación", en: "Open the app" }
-- name: { es: "DCEmgmt", en: "DCEmgmt" }
-  text: { es: "Paquete de R para reestructurar y procesar datos de experimentos de elección discreta.", en: "R package for reshaping and processing data from discrete choice experiments." }
-  url: https://cran.r-project.org/package=DCEmgmt
-  action: { es: "Ver en CRAN", en: "View on CRAN" }
 - name: { es: "Plantilla de R Shiny", en: "R Shiny template" }
   text: { es: "Interfaz de R Shiny sencilla y fácil de usar, vacía, para usarla como esqueleto de un proyecto nuevo.", en: "Simple and user-friendly R Shiny user interface, empty to use as a skeleton for a new project." }
   url: https://github.com/danielpereztr/danielpereztr.github.io/blob/f27e731e41014fe86491ea91d055abecff908836/download/shiny_interface.R
   action: { es: "Ver el código", en: "View the code" }
+- name: { es: "Atlas retributivo sanitario", en: "Atlas retributivo sanitario" }
+  text: { es: "Costes salariales del personal sanitario público por comunidad autónoma y categoría profesional.", en: "Salary costs of public healthcare staff in Spain, by region and professional category. In Spanish." }
+  url: https://atlasretributivosanitario.github.io/
+  action: { es: "Abrir el atlas", en: "Open the atlas" }
+  url2: /posts/ARS/
+  action2: { es: "Por qué lo hice", en: "Why I built it" }

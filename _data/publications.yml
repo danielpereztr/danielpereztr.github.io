@@ -1,13 +1,61 @@
 # Cada entrada aparece en la portada (ES y EN) y en el CV. Orden: la más reciente primero.
-# type: paper | report | thesis · topics: economic, preferences, systems (vacío = solo en «Todas»)
+# type: paper | report | thesis | preprint · topics: economic, preferences, systems, other (vacío = solo en «Todas»)
+- year: 2026
+  type: paper
+  topics: [economic]
+  title: "Cost-effectiveness of bivalent RSVpreF vaccination in older adults in Spain using real-world effectiveness data"
+  authors: "Redondo Margüello, E., Martinón-Torres, F., Masuet-Aumatell, C., Cantarero, D., Pérez-Troncoso, D., Bellmunt-Domingo, A., Sato, R., López-Gómez, V., & López-Ibáñez de Aldecoa, A."
+  venue: "Expert Review of Vaccines"
+  detail: "25(1)"
+  url: https://doi.org/10.1080/14760584.2026.2778212
+- year: 2026
+  type: paper
+  topics: [economic]
+  title: "Cost-Effectiveness of Perioperative Durvalumab for the Treatment of Muscle-Invasive Bladder Cancer in Spain"
+  authors: "Maroto Rey, P., Ruiz del Palacio, S., Bellanca, L., Hettle, R., Pérez, D., Soler, M., & Gimeno Ballester, V."
+  venue: "Current Oncology"
+  detail: "33(12), 738"
+  url: https://doi.org/10.3390/curroncol33120738
+- year: 2026
+  type: paper
+  topics: [other]
+  title: "Truck manufacturers in Europe: collusive businesses and markets, and an approach to estimating economic impact"
+  authors: "Cobo Ruiz, S., Pérez-Troncoso, D., Martín Martín, J. M., & Puertas Medina, R."
+  venue: "ESIC Market"
+  detail: "57(1), e453"
+  url: https://doi.org/10.7200/esicm.57.453
+- year: 2025
+  type: paper
+  topics: [economic]
+  title: "Cost-effectiveness analysis of universal hypothyroidism screening in the general population aged 30–65 years in Spain"
+  authors: "Zafón Llopis, C., Vicente López, O., Cruz Martos, M. Á., de los Santos Real, H., Alcalá Revilla, B., Ojeda Rife, O., Pérez Troncoso, D., Citoler Berdala, B., & Cucalón Arenal, J. M."
+  venue: "Journal of Medical Economics"
+  detail: "28(1), 1683-1695"
+  url: https://doi.org/10.1080/13696998.2025.2563973
+- year: 2025
+  type: paper
+  topics: [systems]
+  title: "How should medicines reimbursement work? The views of Spanish experts"
+  authors: "Rejón-Parrilla, J. C., Epstein, D., Pérez-Troncoso, D., & Espín, J."
+  venue: "Health Economics, Policy and Law"
+  detail: "20(3), 246-263"
+  url: https://doi.org/10.1017/s174413312400029x
 - year: 2024
   type: paper
   topics: [preferences, systems]
   title: "Public Acceptance Of Measures To Control Infectious Diseases Under Different Scenarios Of Severity And Transmissibility"
   authors: "Epstein, D., Pérez-Troncoso, D., Ruiz-Adame, M. and Castañeda, J.A."
   venue: "Value in Health"
+  detail: "27(5), 562-569"
   url: https://doi.org/10.1016/j.jval.2024.01.021
   sjr: 22377
+- year: 2024
+  type: report
+  lang: es
+  topics: [economic]
+  title: "Evaluación de las Unidades de Gestión de Fracturas en la prevención de fracturas secundarias"
+  venue: "Ministerio de Sanidad y AQuAS (RedETS)"
+  detail: "290 pp."
 - year: 2023
   type: paper
   topics: [economic]
@@ -23,16 +71,41 @@
   title: "INES: Interactive tool for construction and extrapolation of partitioned survival models"
   authors: "Gimeno-Ballester, V., Perez-Troncoso, D., Olry-Labry, A. and Epstein, D."
   venue: "Cost Effectiveness and Resource Allocation"
+  detail: "21, 48"
   url: https://doi.org/10.1186/s12962-023-00456-6
   sjr: 21100233600
+- year: 2023
+  type: paper
+  topics: []
+  title: "Neuromuscular electrical stimulation as an adjunct to standard care in improving walking distances in intermittent claudication patients: the NESIC RCT"
+  authors: "Burgess, L., Smith, S., Babber, A., Shalhoub, J., Fiorentino, F., de la Rosa, C. N., Klimowska-Nassar, N., Epstein, D. M., Pérez Troncoso, D., Braithwaite, B., Chetter, I., Coulston, J., Gohel, M., Hinchliffe, R., Stansby, G., & Davies, A. H."
+  venue: "Efficacy and Mechanism Evaluation"
+  detail: "1-71"
+  url: https://doi.org/10.3310/wgrf4128
+- year: 2023
+  type: paper
+  topics: [systems]
+  title: "Burnout, mood disorders and socioeconomic consequences among civil servants: a protocol for a systematic review"
+  authors: "Ruiz-Adame, M., Martínez-Rodríguez, S., Pérez-Troncoso, D., & Dapena-Gómez, M."
+  venue: "HRB Open Research"
+  detail: "6, 32"
+  url: https://doi.org/10.12688/hrbopenres.13738.1
 - year: 2023
   type: report
   lang: ca
   topics: [systems]
-  title: "La càrrega futura de l'excés de casos de diabetis mellitus de tipus 1 durant la pandèmia de COVID a Catalunya"
+  title: "La càrrega futura de l'excés de casos de diabetis mellitus de tipus 1 durant la pandèmia de COVID a Catalunya: avaluació econòmica"
   authors: "Pérez-Troncoso, D., Climent, E., Ballesta, S., Chillarón, J. J., Llauradó Cabot, G., Vivanco-Hidalgo, R. M"
   venue: "AQuAS"
   url: https://scientiasalut.gencat.cat/handle/11351/10681
+- year: 2023
+  type: report
+  lang: ca
+  topics: [systems]
+  title: "La incidència de diabetis mellitus de tipus 1 durant la pandèmia de COVID-19 a Catalunya"
+  authors: "Pérez-Troncoso, D., Climent, E., Ballesta, S., Chillarón, J. J., Llauradó Cabot, G., Ruiz-Baena, J., Velasco-Regulez, B., & Vivanco-Hidalgo, R. M."
+  venue: "AQuAS"
+  url: https://hdl.handle.net/11351/9723
 - year: 2023
   type: report
   lang: ca
@@ -49,6 +122,14 @@
   authors: "Ruiz, J., Llinàs Mallol, L., Pastells-Peiró, R., Pérez-Troncoso, D., Velasco-Regulez, B., Carreño, A. and Vivanco-Hidalgo, R.M."
   venue: "AQuAS"
   url: https://scientiasalut.gencat.cat/handle/11351/9831
+- year: 2023
+  type: report
+  lang: es
+  topics: [preferences, other]
+  title: "¿Cuánto está dispuesto el turista a pagar por la eco-sostenibilidad en hoteles?"
+  authors: "Castañeda García, J. A., Vena Oya, J., Pérez Troncoso, D., & Rodríguez Molina, M. Á."
+  venue: "Cátedra de Gestión Turística, Empleo y Desarrollo, Universidad de Granada"
+  url: https://hdl.handle.net/10481/80550
 - year: 2022
   type: paper
   topics: [preferences]
@@ -67,6 +148,16 @@
   venue: "Value in Health"
   url: https://doi.org/10.1016/j.jval.2022.07.004
   sjr: 22377
+- year: 2022
+  type: paper
+  lang: es
+  topics: [other]
+  title: "Smart Ibérica: imagen de las Cooperativas de Impulso Empresarial"
+  authors: "Pérez-Troncoso, D., Pérez-Suárez, M., & Sánchez-Torné, I."
+  venue: "REVESCO. Revista de Estudios Cooperativos"
+  detail: "141, e82257"
+  url: https://doi.org/10.5209/reve.82257
+  sjr: 21100199128
 - year: 2022
   type: thesis
   lang: es
@@ -88,10 +179,27 @@
 - year: 2021
   type: paper
   lang: es
-  topics: []
+  topics: [other]
   title: "La empresa social: realidad de la economía social en España"
-  authors: "Suárez, M. P., Torné, I. S., & Troncoso, D. P."
+  authors: "Pérez-Suárez, M., Sánchez-Torné, I., & Pérez-Troncoso, D."
   venue: "REVESCO: revista de estudios cooperativos"
-  detail: "(139), 61-70"
+  detail: "139, 61-70"
   url: https://dialnet.unirioja.es/servlet/articulo?codigo=8202989
   sjr: 21100199128
+- year: 2020
+  type: paper
+  lang: es
+  topics: [other]
+  title: "Aproximación al sector forestal de España"
+  authors: "Pérez-Suárez, M., Sánchez-Torné, I., Aguilar Jaenes, M., & Pérez Troncoso, D."
+  venue: "Revista Cubana de Ciencias Forestales"
+  detail: "8(3), 579-593"
+  url: https://cfores.upr.edu.cu/index.php/cfores/article/view/519
+- year: 2020
+  type: preprint
+  topics: [preferences]
+  title: "A step-by-step guide to design, implement, and analyze a discrete choice experiment"
+  authors: "Pérez-Troncoso, D."
+  venue: "arXiv"
+  detail: "2009.11235"
+  url: https://arxiv.org/abs/2009.11235

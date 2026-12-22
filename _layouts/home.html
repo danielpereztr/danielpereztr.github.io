@@ -2,43 +2,22 @@
 layout: default
 ---
 {%- assign l = page.lang -%}{%- assign t = site.data.ui[l] -%}
-<section class="hero">
+{%- assign first = site.data.publications | where: "type", "paper" | first -%}
+<section class="hero" data-hero>
+  <canvas class="map" data-map aria-hidden="true"></canvas>
   <div class="wrap hero-in">
-    <div class="hero-txt">
-      <img class="face" src="/assets/img/profile/pic.png" width="298" height="300" alt="{{ t.photo }}">
+    <div class="hero-txt" data-anchor>
       <h1>Daniel Pérez Troncoso</h1>
       <p class="role">{{ t.lead }}</p>
       <p class="intro">{{ t.intro }}</p>
-      <p class="acts"><a class="btn" href="#{{ t.tools | slugify }}">{{ t.cta1 }}</a> <a class="btn ghost" href="#{{ t.pubs | slugify }}">{{ t.cta2 }}</a></p>
+      <p class="acts"><a class="btn" href="#{{ t.pubs | slugify }}">{{ t.cta1 }}</a> <a class="btn ghost" href="{{ t.cv }}">{{ t.cta2 }}</a></p>
     </div>
-    {% include plane.html t=t %}
+    <div class="now">
+      <a data-now href="{{ first.url }}"><span data-now-title>{{ first.title }}</span></a>
+      <p data-now-venue>{{ first.venue }}, {{ first.year }}</p>
+      <button type="button" class="play" data-play hidden data-pause="{{ t.pause }}" data-start="{{ t.play }}"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path class="i-pause" d="M4 2.5h2.8v11H4zM9.2 2.5H12v11H9.2z"/><path class="i-play" d="M4 2.2 13 8l-9 5.8z"/></svg><span>{{ t.pause }}</span></button>
+    </div>
   </div>
-</section>
-
-<section class="wrap sec" id="{{ t.tools | slugify }}">
-  <div class="head"><h2>{{ t.tools }}</h2><p>{{ t.tools_intro }}</p></div>
-  <article class="feat">
-    <a class="shot" href="https://atlasretributivosanitario.github.io/" tabindex="-1"><img src="/assets/img/atlas-mapa.webp" width="1396" height="974" alt="{{ t.atlas_alt }}"></a>
-    <div>
-      <h3>Atlas retributivo sanitario</h3>
-      <p>{{ t.atlas_text }}</p>
-      <p class="acts"><a class="btn" href="https://atlasretributivosanitario.github.io/">{{ t.atlas_a }}</a> <a class="more" href="/posts/ARS/">{{ t.atlas_b }}</a></p>
-    </div>
-  </article>
-  <article class="feat second">
-    <div>
-      <h3>DCEtool</h3>
-      <p>{{ t.dce_text }}</p>
-      <pre class="cmd" tabindex="0"><code>install.packages('DCEtool')</code></pre>
-      <p class="acts"><a class="btn" href="/posts/DCEtool/">{{ t.dce_a }}</a> <a class="more" href="https://cran.r-project.org/package=DCEtool">{{ t.dce_b }}</a> <a class="more" href="https://github.com/danielpereztr/DCEtool">{{ t.dce_c }}</a></p>
-    </div>
-    <a class="shot" href="/posts/DCEtool/" tabindex="-1"><img src="/assets/img/dcetool.webp" width="1025" height="882" loading="lazy" alt="{{ t.dce_alt }}"></a>
-  </article>
-  <ul class="rows">
-  {%- for x in site.data.tools %}
-    <li><h3>{{ x.name[l] }}</h3><p>{{ x.text[l] }}</p><p><a class="more" href="{{ x.url }}">{{ x.action[l] }}</a></p></li>
-  {%- endfor %}
-  </ul>
 </section>
 
 <section class="tint" id="{{ t.pubs | slugify }}">
@@ -52,6 +31,7 @@ layout: default
         <button type="button" data-topic="economic" aria-pressed="false">{{ t.t_economic }}</button>
         <button type="button" data-topic="preferences" aria-pressed="false">{{ t.t_preferences }}</button>
         <button type="button" data-topic="systems" aria-pressed="false">{{ t.t_systems }}</button>
+        <button type="button" data-topic="other" aria-pressed="false">{{ t.t_other }}</button>
       </div>
       <p class="count" role="status" data-count></p>
     </div>
@@ -61,14 +41,14 @@ layout: default
       <h3>{{ y.name }}</h3>
       <ol>
       {%- for p in y.items %}
-        <li data-topics="{{ p.topics | join: ' ' }}">
-          <h4><a href="{{ p.url }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.title }}</a></h4>
+        <li data-topics="{{ p.topics | join: ' ' }}" data-type="{{ p.type }}">
+          <h4>{% if p.url %}<a href="{{ p.url }}"{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.title }}</a>{% else %}<span{% if p.lang %} lang="{{ p.lang }}"{% endif %}>{{ p.title }}</span>{% endif %}</h4>
           <p class="venue">{{ t[p.type] }}. <cite>{{ p.venue }}</cite>{% if p.detail %}, {{ p.detail }}{% endif %}</p>
-          <p class="auth">{% include authors.html a=p.authors %}</p>
+          <p class="auth">{% if p.authors %}{% include authors.html a=p.authors %}{% else %}{{ t.coauthor }}{% endif %}</p>
           <p class="links">
             {%- if p.extra %}<a href="{{ p.extra.url }}">{{ p.extra[l] }}</a>{% endif %}
             {%- if p.sjr %}<a href="https://www.scimagojr.com/journalsearch.php?q={{ p.sjr }}&amp;tip=sid&amp;exact=no">{{ t.sjr }}</a>{% endif -%}
-            <button type="button" class="copy" hidden data-ok="{{ t.copied }}" data-bad="{{ t.copy_fail }}" data-cite="{% include cite.html p=p %}">{{ t.copy }}<span class="vh">: {{ p.title }}</span></button>
+            {% if p.authors %}<button type="button" class="copy" hidden data-ok="{{ t.copied }}" data-bad="{{ t.copy_fail }}" data-cite="{% include cite.html p=p %}">{{ t.copy }}<span class="vh">: {{ p.title }}</span></button>{% endif %}
           </p>
         </li>
       {%- endfor %}
@@ -77,6 +57,24 @@ layout: default
     {%- endfor %}
     <div class="empty" data-empty hidden><p>{{ t.empty }}</p><button type="button" class="btn" data-reset>{{ t.reset }}</button></div>
   </div>
+</section>
+
+<section class="wrap sec" id="{{ t.tools | slugify }}">
+  <div class="head"><h2>{{ t.tools }}</h2><p>{{ t.tools_intro }}</p></div>
+  <article class="feat">
+    <div>
+      <h3>DCEtool</h3>
+      <p>{{ t.dce_text }}</p>
+      <pre class="cmd" tabindex="0"><code>install.packages('DCEtool')</code></pre>
+      <p class="acts"><a class="btn" href="/posts/DCEtool/">{{ t.dce_a }}</a> <a class="more" href="https://cran.r-project.org/package=DCEtool">{{ t.dce_b }}</a> <a class="more" href="https://github.com/danielpereztr/DCEtool">{{ t.dce_c }}</a></p>
+    </div>
+    <a class="shot" href="/posts/DCEtool/" tabindex="-1"><img src="/assets/img/dcetool.webp" width="1025" height="882" loading="lazy" alt="{{ t.dce_alt }}"></a>
+  </article>
+  <ul class="rows">
+  {%- for x in site.data.tools %}
+    <li><h3>{{ x.name[l] }}</h3><p>{{ x.text[l] }}</p><p><a class="more" href="{{ x.url }}">{{ x.action[l] }}</a>{% if x.url2 %}<a class="more" href="{{ x.url2 }}">{{ x.action2[l] }}</a>{% endif %}</p></li>
+  {%- endfor %}
+  </ul>
 </section>
 
 <section class="wrap sec" id="{{ t.materials | slugify }}">
@@ -89,10 +87,11 @@ layout: default
 </section>
 
 <section class="wrap sec career">
-  <div class="head"><h2>{{ t.path }}</h2><p>{{ t.path_text }}</p><p><a class="btn" href="{{ t.cv }}">{{ t.cv_link }}</a></p></div>
+  <div class="head"><img class="face" src="/assets/img/profile/pic.png" width="298" height="300" loading="lazy" alt="{{ t.photo }}"><h2>{{ t.path }}</h2><p>{{ t.path_text }}</p><p><a class="btn" href="{{ t.cv }}">{{ t.cv_link }}</a></p></div>
   <dl class="jobs">
   {%- for j in site.data.cv.jobs %}
     <div><dt>{{ j[l][0] }}</dt><dd><b>{{ j[l][1] }}</b><br>{{ j.org }}</dd></div>
   {%- endfor %}
   </dl>
 </section>
+<script src="/assets/js/hero.js?v={{ site.time | date: '%s' }}" defer></script>

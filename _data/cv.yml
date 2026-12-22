@@ -1,8 +1,13 @@
 jobs:
-  - { es: ["2023 – presente", "Consultor HEOR"], en: ["2023 – present", "HEOR Consultant"], org: "Outcomes’10" }
-  - { es: ["2022 – 2023", "Técnico de evaluación sanitaria"], en: ["2022 – 2023", "HTA technician"], org: "AQuAS" }
-  - { es: ["Abril y mayo de 2022", "Profesor sustituto interino"], en: ["April – May 2022", "Lecturer"], org: "Universidad de Granada" }
-  - { es: ["Sept. 2019 – julio 2022", "Investigador"], en: ["Sept 2019 – July 2022", "Researcher"], org: "Universidad de Granada" }
+  - { es: ["Abril de 2023 – presente", "Principal, Economía de la Salud"], en: ["April 2023 – present", "Principal, Health Economics"], org: "Outcomes’10, a ProductLife Group Company" }
+  - { es: ["2025 – presente", "Profesor de Probabilidad y Estadística"], en: ["2025 – present", "Lecturer in Probability and Statistics"], org: "Universidad Tecnológica Atlántico-Mediterráneo (UTAMED)" }
+  - { es: ["Oct. 2022 – abril 2023", "Técnico de evaluación económica de tecnologías sanitarias"], en: ["Oct 2022 – April 2023", "Health technology assessment technician, economic evaluation"], org: "Agència de Qualitat i Avaluació Sanitàries de Catalunya (AQuAS)" }
+  - { es: ["Abril – mayo 2022", "Profesor sustituto interino de Microeconomía"], en: ["April – May 2022", "Lecturer in Microeconomics"], org: "Universidad de Granada" }
+  - { es: ["Sept. 2019 – agosto 2022", "Investigador"], en: ["Sept 2019 – August 2022", "Researcher"], org: "Universidad de Granada" }
+projects:
+  - { es: ["2026", "Investigador principal"], en: ["2026", "Principal investigator"], name: "FORECAST: generación de herramientas para la modelización y extrapolación de datos para la evaluación económica de tecnologías sanitarias", org: "UTAMED" }
+  - { es: ["2020 – 2023", "Apoyo metodológico, recolección de evidencia y modelización"], en: ["2020 – 2023", "Methodological support, evidence collection and modelling"], name: "Cost-Effectiveness of Advanced Therapy Medicinal Products (CEAT)", org: "Ministerio de Ciencia e Innovación", url: "https://www.ugr.es/~ceat/index-es.html" }
+  - { es: ["2019 – 2022", "Apoyo estadístico"], en: ["2019 – 2022", "Statistical support"], name: "Paraplegia Prevention in Aortic Aneurysm Repair by Thoracoabdominal Staging with Minimally-Invasive Segmental Artery Coil-Embolization (PAPAartis)", org: "Unión Europea" }
 education:
   - { es: ["2019 – 2022", "Doctorado en Economía Pública - Salud (cum laude)"], en: ["2019 – 2022", "PhD Public Economics - Health (cum laude)"], org: "Universidad de Granada" }
   - { es: ["2018 – 2019", "Máster en Economía / Economics"], en: ["2018 – 2019", "Master in Economics"], org: "Universidad de Granada" }
@@ -10,7 +15,7 @@ education:
 software:
   - { cite: "Pérez-Troncoso, D. (2022). DCEmgmt: DCE Data Reshaping and Processing", url: "https://cran.r-project.org/package=DCEmgmt" }
   - { cite: "Pérez-Troncoso, D. (2021). DCEtool: Efficient and Accessible Discrete Choice Experiments", url: "https://cran.r-project.org/package=DCEtool" }
-  - { cite: "Epstein, D. M., Pérez-Troncoso, D. (2021). ICER tool", url: "https://icertool.shinyapps.io/ICERtool/" }
+  - { cite: "Epstein, D. M., Pérez-Troncoso, D. (2022). icertool: Calculate and Plot ICER", url: "https://cran.r-project.org/package=icertool" }
 skills:
   - { es: "Programación y estadística en R y RStudio", en: "Programming and statistics in R and RStudio", v: 100 }
   - { es: "Estadística con Stata", en: "Statistics with Stata", v: 95 }
@@ -23,3 +28,13 @@ skills:
 languages:
   - { es: ["Español", "Nativo"], en: ["Spanish", "Native"] }
   - { es: ["Inglés", "C2 Cambridge"], en: ["English", "C2 Cambridge"] }
+courses:
+  - { y: 2024, t: "R desde cero aplicado a la docencia e investigación en Economía", o: "Universidad de Granada" }
+  - { y: 2022, t: "Experimentos de elección discreta para la evaluación económica", o: "Universidad de Granada" }
+  - { y: 2021, t: "Experimentos de elección discreta para la evaluación económica", o: "Asociación de Economía de la Salud" }
+  - { y: 2020, t: "Diseño, implementación y análisis de experimentos de elección discreta", o: "Universidad de Granada" }
+  - { y: "2020 – 2026", t: "Willingness to pay", o: "Master in Economics, Universidad de Granada" }
+training:
+  - { y: 2021, t: "Network Meta-Analysis in Relative Effectiveness Research", o: "ISPOR" }
+  - { y: 2020, t: "Practical use of multiple imputation to handle missing data in Stata", o: "University College London" }
+  - { y: 2019, t: "Metodología de la evaluación económica de medicamentos y tecnologías sanitarias", o: "Escuela Andaluza de Salud Pública" }

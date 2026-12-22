@@ -12,6 +12,7 @@ Web personal de Daniel Pérez Troncoso, economista de la salud. Hecha con Jekyll
 | Cambiar puestos, estudios o competencias | `_data/cv.yml` |
 | Cambiar la biografía | `_includes/bio-es.md` y `_includes/bio-en.md` |
 | Cambiar cualquier otro texto | `_data/ui.yml` |
+| Congresos, proyectos y cursos del CV | `_data/talks.yml`, `_data/cv.yml` |
 | Escribir un artículo | `_posts/AAAA-MM-DD-Nombre.md` (`lang: en` si es en inglés) y enlázalo desde la portada |
 
 Al subir a `main`, GitHub Actions construye la web y la publica en `gh-pages`.
