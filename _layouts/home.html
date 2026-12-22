@@ -9,8 +9,11 @@ layout: default
   <div class="wrap hero-in">
     <div class="hero-txt" data-anchor>
       <h1>Daniel Pérez Troncoso</h1>
-      <p class="role">{{ t.lead }}</p>
-      <p class="intro">{{ t.intro }}</p>
+      <div class="who">
+        <img class="face" src="/assets/img/profile/pic.png" width="298" height="300" alt="{{ t.photo }}">
+        <p class="role">{{ t.lead }}</p>
+        <p class="intro">{{ t.intro }}</p>
+      </div>
       <p class="acts"><a class="btn" href="#{{ t.pubs | slugify }}">{{ t.cta1 }}</a> <a class="btn ghost" href="{{ t.cv }}">{{ t.cta2 }}</a></p>
     </div>
     <div class="now glass">
@@ -100,7 +103,7 @@ layout: default
 </section>
 
 <section class="wrap sec career">
-  <div class="head"><img class="face" src="/assets/img/profile/pic.png" width="298" height="300" loading="lazy" alt="{{ t.photo }}"><h2>{{ t.path }}</h2><p>{{ t.path_text }}</p><p><a class="btn" href="{{ t.cv }}">{{ t.cv_link }}</a></p></div>
+  <div class="head"><h2>{{ t.path }}</h2><p>{{ t.path_text }}</p><p><a class="btn" href="{{ t.cv }}">{{ t.cv_link }}</a></p></div>
   <dl class="jobs">
   {%- for j in site.data.cv.jobs %}
     <div><dt>{{ j[l][0] }}</dt><dd><b>{{ j[l][1] }}</b><br>{{ j.org }}</dd></div>

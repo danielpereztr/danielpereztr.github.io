@@ -72,7 +72,9 @@ main:focus{outline:0}
 .play:hover span{text-decoration:underline;text-underline-offset:.2em}
 .play svg{fill:currentColor}
 .play .i-play,.play.off .i-pause{display:none}.play.off .i-play{display:inline}
-.face{width:7rem;margin-bottom:1.25rem}
+.who{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto 1fr;column-gap:1.25rem;margin:1.1rem 0 1.5rem}
+.who .face{grid-row:1/3;align-self:center}.who .role{margin:0}.who .intro{margin:.3rem 0 0;max-width:27rem}
+.face{width:6.75rem;height:6.75rem;object-fit:cover;border-radius:50%;border:3px solid var(--edge);box-shadow:0 12px 28px -12px var(--shade)}
 
 .sec{padding-top:clamp(3.5rem,8vw,6.5rem);padding-bottom:clamp(3.5rem,8vw,6.5rem)}
 .head{margin-bottom:2.25rem}
@@ -193,7 +195,8 @@ code{font:.94em/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
   .top .name{margin-right:auto}
   .top nav{order:3;flex-basis:100%;margin:0;justify-content:space-between;gap:.5rem}
   .hero{height:auto;max-height:none;min-height:0}
-  .hero-in{display:block;height:auto;padding-top:29rem}
+  .hero-in{display:block;height:auto;padding-top:25rem}
+  .who .face{width:4.75rem;height:4.75rem;grid-row:1}.who .role{align-self:center}.who .intro{grid-column:1/3;margin-top:.8rem}
   .now{width:auto;margin-top:1.75rem;min-height:14rem}
   .year{grid-template-columns:1fr;gap:.9rem}
   .year h3{position:static}
