@@ -40,14 +40,26 @@
     });
   }
 
-  // El correo va cifrado en el HTML y solo se descifra cuando alguien lo pide.
-  for (const b of $$('[data-m]')) {
-    show(b);
-    b.addEventListener('click', () => {
-      const m = b.dataset.m.match(/../g).map((h, i) => String.fromCharCode(parseInt(h, 16) ^ (23 + i * 5) % 127)).join('');
-      const a = document.createElement('a');
-      a.className = 'mail'; a.href = `mailto:${m}`; a.textContent = m;
-      b.replaceWith(a); a.focus();
+  // El correo va cifrado (AES-GCM) y la clave no está en la página: es la respuesta de quien pregunta.
+  const ask = $('[data-ask]');
+  if (ask && window.crypto?.subtle && !navigator.webdriver) {
+    const open = $('[data-open]', ask), box = $('div', ask), input = $('input', ask), go = $('.btn', ask), say = $('[role=status]', ask);
+    const bytes = (t) => Uint8Array.from(atob(t), (c) => c.charCodeAt(0));
+    show(ask);
+    open.addEventListener('click', (e) => { if (!e.isTrusted) return; open.hidden = true; box.hidden = false; input.focus(); });
+    ask.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!e.isTrusted || go.disabled) return;
+      const word = input.value.normalize('NFD').replace(/[^a-z]/gi, '').toLowerCase();
+      go.disabled = true; say.textContent = ask.dataset.wait;
+      try {
+        const raw = await crypto.subtle.importKey('raw', new TextEncoder().encode(word), 'PBKDF2', false, ['deriveKey']);
+        const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: bytes(ask.dataset.salt), iterations: +ask.dataset.rounds }, raw, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+        const mail = new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes(ask.dataset.iv) }, key, bytes(ask.dataset.box))).trim();
+        const a = document.createElement('a');
+        a.className = 'mail'; a.href = `mailto:${mail}`; a.textContent = mail;
+        ask.replaceWith(a); a.focus();
+      } catch { say.textContent = ask.dataset.bad; go.disabled = false; input.select(); }
     });
   }
 
