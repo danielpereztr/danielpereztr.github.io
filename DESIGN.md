@@ -7,7 +7,8 @@
 - **Degradados:** cielo → teja, siempre los dos colores de la foto. Cambian de intensidad por sección.
 - **Cristal:** solo donde hay algo detrás: navegación y artículo activo. Opaco con `prefers-reduced-transparency`.
 - **FORECAST:** panel oscuro propio; las curvas salen de `tools/curvas.py` (datos simulados, rotulados como tales).
-- **Correo:** cifrado en el HTML y descifrado al pulsar. No escribirlo nunca en claro en el repositorio.
+- **Correo:** cifrado con AES-GCM en `_data/correo.yml` (se genera con `tools/correo.mjs`). La clave es la respuesta a la pregunta del pie. No escribirlo nunca en claro en el repositorio.
+- **Privacidad:** no publicar DNI, dirección, teléfono, fecha de nacimiento, ciudad de residencia ni notas o contratos. Quitar metadatos a los archivos descargables.
 - **Jerarquía:** publicaciones primero, después herramientas, materiales y trayectoria.
 - **Estructura:** todo el catálogo en una página (herramientas, publicaciones con buscador, materiales, trayectoria). El CV y los artículos van aparte.
 - **Evitar:** rejillas de tarjetas iguales, antetítulos, barras de progreso, insignias y sombras decorativas.

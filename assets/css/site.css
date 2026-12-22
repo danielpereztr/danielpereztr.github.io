@@ -148,6 +148,9 @@ code{font:.94em/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .contact li:first-child{flex-basis:100%}
 .contact a{display:inline-block;padding:.25rem 0}
 .contact button.mail{font-family:inherit;color:var(--ink);background:none;border:0;padding:.25rem 0;text-align:left;text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:var(--tile);text-underline-offset:.2em;cursor:pointer}
+.ask label{display:block;font-weight:600;margin-bottom:.4rem}.ask span{display:flex;flex-wrap:wrap;gap:.6rem}
+.ask input{font:inherit;color:var(--ink);background:var(--ground);border:1.5px solid var(--soft);border-radius:6px;padding:.55rem .8rem;width:14rem;max-width:100%}
+.ask [role=status]{margin:.4rem 0 0}.ask [role=status]:empty{display:none}
 .contact .mail{overflow-wrap:anywhere;font-size:clamp(1.35rem,3vw,2.1rem);font-weight:700;letter-spacing:-.02em}
 
 .phead{padding-top:clamp(2rem,5vw,4rem);padding-bottom:2.5rem}

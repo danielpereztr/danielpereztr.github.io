@@ -49,7 +49,11 @@
       <p>{{ t.bugs }} <a href="https://github.com/danielpereztr/DCEtool/issues">{{ t.bugs_link }}</a>.</p>
     </div>
     <ul class="contact">
-      <li><button type="button" class="mail" hidden data-m="736c44544e4a41487f23242f3a3473010801">{{ t.mail_show }}</button><noscript>{{ t.mail_nojs }}</noscript></li>
+      <li><form class="ask" hidden data-ask data-salt="{{ site.data.correo.salt }}" data-iv="{{ site.data.correo.iv }}" data-box="{{ site.data.correo.data }}" data-rounds="{{ site.data.correo.rounds }}" data-wait="{{ t.mail_wait }}" data-bad="{{ t.mail_bad }}">
+          <button type="button" class="mail" data-open>{{ t.mail_show }}</button>
+          <div hidden><label for="who">{{ t.mail_q }}</label><span><input id="who" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="40"><button class="btn">{{ t.mail_go }}</button></span></div>
+          <p role="status"></p>
+        </form><noscript>{{ t.mail_nojs }}</noscript></li>
       <li><a href="https://github.com/danielpereztr">GitHub</a></li>
       <li><a href="https://twitter.com/danielpereztr">Twitter</a></li>
       <li><a href="/feed.xml">RSS</a></li>

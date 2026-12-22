@@ -1,5 +1,9 @@
 es:
   mail_show: "Mostrar mi correo"
+  mail_q: "Para frenar a los robots, escribe mi primer apellido"
+  mail_go: "Ver el correo"
+  mail_wait: "Descifrando…"
+  mail_bad: "No coincide. Es la segunda palabra del nombre que aparece arriba, en el menú."
   mail_nojs: "El correo solo se muestra con JavaScript, para evitar el spam. También puedes escribirme por Twitter o GitHub."
   fc_text: "Proyecto que dirijo para crear una aplicación abierta y gratuita que ajusta curvas paramétricas a datos de supervivencia y extrapola más allá del seguimiento del ensayo. Para Windows y Linux."
   fc_fund: "Financiado por el Programa de Ayudas a la Investigación Javier Imbroda, de UTAMED."
@@ -79,6 +83,10 @@ es:
   print: "Imprimir o guardar en PDF"
 en:
   mail_show: "Show my email"
+  mail_q: "To keep bots out, type my first surname"
+  mail_go: "Show the email"
+  mail_wait: "Decrypting…"
+  mail_bad: "That doesn’t match. It is the second word of the name in the menu at the top."
   mail_nojs: "The email address only appears with JavaScript, to avoid spam. You can also reach me on Twitter or GitHub."
   fc_text: "A project I lead to build a free, open application that fits parametric curves to survival data and extrapolates beyond trial follow-up. For Windows and Linux."
   fc_fund: "Funded by UTAMED’s Javier Imbroda research grant programme. Website in Spanish."
